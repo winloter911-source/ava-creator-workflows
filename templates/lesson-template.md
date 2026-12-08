@@ -1,0 +1,23 @@
+# Lesson writing outline
+
+This is a writing template for a new AVA lesson. Replace the prompts below with the actual lesson content; participants should receive a complete explanation and exercise.
+
+## Opening
+
+Start with a situation the participant recognizes. Explain which decision or task the lesson helps with and show the result they will keep. Use only supplied personal experience or an explicitly fictional example.
+
+## Explain the decision
+
+Connect the starting problem to the decision the participant needs to make. Explain relevant choices in familiar language and show how the current situation affects them.
+
+## Work through an example
+
+Use one concrete example to show the reasoning. Distinguish what is known, what is chosen and what still needs testing. Show how the decision affects the next action.
+
+## Start the exercise
+
+Give the actual materials and launch instructions. Explain what the participant will do, how to answer in their own words and how to change an answer or continue after a pause where relevant.
+
+## Keep and use the result
+
+Explain what to review, what files or work to save, what counts as complete and how the result connects to the next lesson. Link the actual files once they exist.

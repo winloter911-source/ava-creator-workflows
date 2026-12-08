@@ -1,0 +1,56 @@
+{
+  "schema_version": "ava.content-passport/1.0",
+  "workflow_version": "ava.lesson-01.en/1.0.0",
+  "lesson": 1,
+  "language": "en",
+  "created_at": null,
+  "status": "fictional_demo",
+  "source_note": "Fictional teaching example. Not a real participant case or a claim about AVA results.",
+  "participant_name": "Alex",
+  "self_reported": {
+    "topic": "Websites for local service businesses",
+    "publishing_stage": "Publishing inconsistently",
+    "audience_size": "Under 1,000 followers",
+    "audience_relevance": "Mixed; relevance has not been systematically checked",
+    "current_challenge": "Has work to show, but few inquiries come from the blog and topics feel random",
+    "offer_status": "Ready service",
+    "offer_description": "Designing a first website for a local service business",
+    "available_evidence": ["Two completed website projects", "The process of planning a website structure"]
+  },
+  "decisions": {
+    "goal_statement": "I create content about websites to receive inquiries from local service-business owners who need their first site.",
+    "primary_goal": {
+      "goal_id": "leads",
+      "label": "Inquiries and leads",
+      "reason": "Build a more consistent way for suitable potential clients to discover the service"
+    },
+    "supporting_priorities": [
+      {"goal_id": "audience", "label": "Relevant followers"},
+      {"goal_id": "trust", "label": "Expertise and trust"}
+    ],
+    "review_horizon": "Review these decisions after 30 days; this is not a promised outcome",
+    "immediate_milestone": "Clarify one priority type of service business and the task that makes a first website useful",
+    "viewer_next_step": "Send a message describing the website project",
+    "viewer_next_step_readiness": "Messaging is available; the profile instruction and first response still need to be prepared",
+    "main_indicator": "Inquiries whose needs fit the service, with their source recorded",
+    "baseline": null,
+    "numeric_target": null
+  },
+  "hypotheses": {
+    "audience": "Owners of local service businesses who need their first website",
+    "recommended_direction": "Show concrete website decisions and examples that help these owners understand their next step"
+  },
+  "open_questions": [
+    "Which type of service business should be the first priority?",
+    "What situation makes its owner start looking for a website?",
+    "Which completed project best illustrates that situation?",
+    "How many suitable inquiries currently arrive, and from which sources?"
+  ],
+  "next_actions": [
+    "Bring this passport into Lesson 2 to clarify the audience and its task",
+    "Prepare a clear instruction for messaging and a useful first response",
+    "Record the starting level of suitable inquiries and how their sources will be tracked"
+  ],
+  "next_lesson": "Audience and its task",
+  "content_volume_and_mix": "To be decided in later steps"
+}

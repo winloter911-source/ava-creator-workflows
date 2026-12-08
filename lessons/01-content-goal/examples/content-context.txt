@@ -1,0 +1,45 @@
+CONTENT PASSPORT - AVA - LESSON 1
+FICTIONAL TEACHING EXAMPLE - NOT A REAL PARTICIPANT CASE
+Workflow: ava.lesson-01.en/1.0.0
+Status: fictional_demo
+Participant: Alex (fictional)
+
+PARTICIPANT INFORMATION IN THIS EXAMPLE
+Topic: Websites for local service businesses
+Publishing: Publishing inconsistently
+Audience: Under 1,000 followers
+Relevance: Mixed; relevance has not been systematically checked
+Challenge: Has work to show, but few inquiries come from the blog and topics feel random
+Offer: Designing a first website for a local service business. Ready service
+Evidence: Two completed website projects; The process of planning a website structure
+
+DECISIONS IN THIS EXAMPLE
+Goal: I create content about websites to receive inquiries from local service-business owners who need their first site.
+Priorities: Inquiries and leads > Relevant followers > Expertise and trust
+Why now: Build a more consistent way for suitable potential clients to discover the service
+Review: Review these decisions after 30 days; this is not a promised outcome
+Viewer action: Send a message describing the website project
+Readiness: Messaging is available; the profile instruction and first response still need to be prepared
+Main indicator: Inquiries whose needs fit the service, with their source recorded
+Baseline: not recorded
+Numeric target: not set
+
+HYPOTHESES
+Audience: Owners of local service businesses who need their first website
+Direction: Show concrete website decisions and examples that help these owners understand their next step
+
+OPEN QUESTIONS
+- Which type of service business should be the first priority?
+- What situation makes its owner start looking for a website?
+- Which completed project best illustrates that situation?
+- How many suitable inquiries currently arrive, and from which sources?
+
+NEXT ACTIONS
+- Bring this passport into Lesson 2 to clarify the audience and its task
+- Prepare a clear instruction for messaging and a useful first response
+- Record the starting level of suitable inquiries and how their sources will be tracked
+
+NEXT LESSON: AUDIENCE AND ITS TASK
+This is a fictional example. Do not use these answers as another participant's personal context.
+For a real participant, use their confirmed passport, check hypotheses separately and confirm new decisions.
+Video volume and content allocation are not decided yet.
