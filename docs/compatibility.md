@@ -26,6 +26,28 @@ Packaging checks cover workflow section structure, preservation of the card bloc
 
 The content objective was achieved in the second Russian run; the 0.2.1 refinements have only document and packaging checks so far. Its full-map presentation and JSON output shape still need a focused execution check. The second run used valid explicit paths, so it did not exercise the missing-attachment fallback. A separate full English run and other applications remain unvalidated. The example files demonstrate the 0.2.0 output with canonical field shapes; they are fictional and are not another participant test.
 
+## Lesson 3 — completed source run and revision
+
+On 10 December 2026, a Russian participant run of `ava.lesson-03.en/0.1.0` completed using an explicitly supplied Lesson 2 TXT and a real Saved references CSV. The participant confirmed a watchlist of seven creators and six selected videos from three creators in the export. All six were explicitly chosen for Lesson 4. The complete five-task audience map, goal and priority order were retained. Four files were generated; the six-page PDF and its links were checked.
+
+The content descriptions came from participant viewing notes, while authorship and metrics came from the supplied CSV. The facilitator did not independently watch the Instagram videos. The run demonstrates the participant-operated Studio-to-export route with those evidence limits. It does not establish audience demand, causes of performance or future results.
+
+The run exposed late save instructions, a language question that was unnecessary for the author's default audience, creator recommendations whose evidence basis needed to be clearer, selection criteria explained too late, and an unjustified suggestion to reduce six references to four. The participant corrected the scope before confirmation. A current creator explanation also retained outdated wording after its role had been clarified.
+
+Revisions 0.1.1–0.1.3 introduced English search defaults, practical Studio instructions before progress questions, attribution for creator suggestions and saving with the AVA heart before sharing links. Version `ava.lesson-03.en/0.2.0` adds the selection criteria before browsing, carries every selected reference into the next lesson by default, supports canonical decision fields and requires updated current explanations. It retains `/reel/`, `/reels/` and `/p/` link normalization by post identifier.
+
+The revised workflow, English teaching page, launch messages, help and printable checklist have document and packaging checks. The practical route and 13-column CSV contract were checked against the local Inspiration implementation. The tested Lesson 2 question-card block is unchanged. Personal participant data is excluded from this repository.
+
+The completed live run used 0.1.0; the revised 0.2.0 interaction and a separate full English run remain untested. Do not describe packaging checks as a second participant run. Interface labels may vary with the installed Studio version.
+
+## Lesson 4 — first participant pilot
+
+Workflow `ava.lesson-04.en/0.1.0` is prepared for a first participant test. It accepts the supplied Lesson 3 TXT or JSON, including legacy decision aliases, and retains the full audience task map and selected analysis list. Its handoff contract was checked against the completed six-reference Lesson 3 output. This check did not execute the interview or produce a participant Idea Blueprint.
+
+The workflow uses eight analysis lenses, identifies source-access limits, distinguishes observations from performance hypotheses and adapts ideas using the participant's own material. It carries all approved ideas forward by default and requests only missing information. The native question-card block matches the tested Lesson 2 block.
+
+Document checks cover input requirements, field continuity, reference IDs, source-attribution rules, confirmation and four-file instructions. The teaching page, English and Russian launch messages and help are included. A completed live run, actual media-access handling, file generation and independent English execution remain to be validated.
+
 ## Other applications
 
 ChatGPT and Claude can use written instructions and participant context, but this release has not been validated end to end in those applications. Their question controls and file tools may differ. Do not assume that a GitHub link adds the same interface to every client.

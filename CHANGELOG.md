@@ -1,5 +1,14 @@
 # Change history
 
+## 1.2.0 — Lesson 3 materials and Lesson 4 pilot — 10 December 2026
+
+- Reviewed a completed Russian run of Lesson 3 workflow 0.1.0, with a real six-reference export and four confirmed output files. Recorded source-access limits and remaining validation work.
+- Released Lesson 3 workflow 0.2.0: English search defaults; a practical 30-day collection guide before progress questions; creator-suggestion attribution; reference criteria and heart-saving instructions before browsing; recovery for already shared links; complete selected collection carried forward by default.
+- Removed the compulsory smaller analysis shortlist. Similar presentation formats do not erase distinct topics. Current creator explanations must reflect confirmed updates.
+- Added the English teaching page, concise launch messages, help and a printable reference checklist. The native community package is maintained outside this public repository.
+- Added Lesson 4 pilot 0.1.0, its teaching page, launch messages and help. It analyzes the agreed collection through eight lenses and develops ideas from the participant's own evidence. It is ready for a first participant test, not claimed as live-tested.
+- Preserved the tested question-card block and private-output boundary. Updated the course map, compatibility notes and package hashes.
+
 ## 1.1.0 — 9 December 2026
 
 - Packaged Lesson 2 for community use: English lesson, workflow 0.2.1, launch message, help and a fictional three-page Audience Passport with matching context files.

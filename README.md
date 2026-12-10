@@ -2,7 +2,7 @@
 
 Practical lessons for turning content ideas into a repeatable process. Start by deciding what your content should achieve.
 
-The [course map](lessons/README.md) shows the full sequence. Lessons 1 and 2 include written lessons, workflows and examples. Lessons 3–9 describe the planned steps.
+The [course map](lessons/README.md) shows the full sequence. Lessons 1–3 include written lessons and downloadable workflows. Lesson 4 is ready for its first participant test. Lessons 5–9 describe the planned steps.
 
 ## Start with Lesson 1
 
@@ -73,13 +73,25 @@ The main materials are in English. You can ask the facilitator to use another la
 
 This release targets Codex desktop. See [compatibility and validation](docs/compatibility.md) before using another app. A link to a workflow does not install native question cards in an app that lacks them.
 
-Release 1.1.0. [Change history](CHANGELOG.md).
+Release 1.2.0. [Change history](CHANGELOG.md).
 
 ## Continue with Lesson 2
 
 **[Understand Your Audience](lessons/02-audience/lesson.md)** uses your own Lesson 1 passport to choose one priority audience, explore what matters to them and define criteria for useful references. You keep an Audience Passport and updated context for Lesson 3.
 
 Attach the [Lesson 2 workflow](lessons/02-audience/workflow.en.txt) and your own `content-context.txt` or `content-context.json`, then use its [launch message](lessons/02-audience/start.en.txt). Two Russian runs are complete; the current workflow adds small refinements from the second review. See [validation notes](docs/compatibility.md) for what was tested and what remains.
+
+## Continue with Lesson 3
+
+**[Find References in Inspiration](lessons/03-inspiration/lesson.md)** connects your audience passport to a real saved collection. Learn what to look for, save useful videos with the heart and return the actual Saved references CSV. All selected references continue into Lesson 4 unless you choose otherwise.
+
+Attach the [workflow](lessons/03-inspiration/workflow.en.txt) and your own Lesson 2 context in a new chat, then use the [launch message](lessons/03-inspiration/start.en.txt). Version 0.2.0 incorporates a completed Russian run's feedback. Its refinements have document checks; see [validation notes](docs/compatibility.md).
+
+## Test Lesson 4
+
+**[Analyze and Adapt Ideas](lessons/04-reference-analysis/lesson.md)** uses your Lesson 3 collection to develop ideas from your own examples. It separates source observations from hypotheses and produces an Idea Blueprint for scriptwriting.
+
+Attach the [pilot workflow](lessons/04-reference-analysis/workflow.en.txt) and your own Lesson 3 context, then use its [launch message](lessons/04-reference-analysis/start.en.txt). This is the first participant pilot, version 0.1.0; no completed live run is claimed.
 
 ## Maintaining the materials
 

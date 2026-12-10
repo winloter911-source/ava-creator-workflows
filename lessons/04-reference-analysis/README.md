@@ -1,9 +1,18 @@
-# Lesson 4 Analyze and Adapt Ideas
+# Lesson 4 — Analyze and Adapt Ideas
 
-Status: planned. The guided workflow and finished lesson are not available yet.
+Turn your saved references into ideas supported by your own examples.
 
-Bring your reference collection. Examine each video's topic, promise, opening, explanation, evidence, format and viewer action. Identify what you can adapt using your own experience, and keep possible reasons for a video's performance separate from observed facts.
+- [Read the lesson](lesson.md)
+- [Download the workflow](workflow.en.txt)
+- [English launch message](start.en.txt) · [Russian launch message](start.ru.txt)
+- [Get help](troubleshooting.md)
 
-You will keep a collection of adapted ideas and choose a manageable first series. The lesson is complete when each selected idea has a clear purpose and material you can genuinely contribute.
+Attach the workflow and your own Lesson 3 `content-context.txt` or `content-context.json` in a new Codex desktop chat. One context file is enough. Keep the original references available in case the chat needs video, a transcript or your viewing notes.
 
-[Back to the course map](../README.md).
+The workflow analyzes the agreed collection through eight lenses, separates observations from hypotheses and helps you adapt the ideas to your audience and actual material. All selected references stay in scope by default. You keep an Idea Blueprint PDF, cumulative text and JSON context, and a community card for your review.
+
+## Pilot status
+
+Workflow `ava.lesson-04.en/0.1.0` is ready for its first participant test. Its input contract, carried fields, question-card block and file instructions have document checks. No completed live Lesson 4 run or generated participant outcome is claimed. Lesson 3's completed six-reference collection is used to check handoff compatibility only.
+
+[Validation notes](../../docs/compatibility.md) · [Back to the course map](../README.md)

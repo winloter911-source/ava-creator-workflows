@@ -1,5 +1,5 @@
 {
-  "release": "1.1.0",
+  "release": "1.2.0",
   "files": [
     {
       "path": ".gitattributes",
@@ -18,23 +18,23 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "cbd7c5d3f360348d09decc0f426056946717e1117991caa2b2fe194848cbf103",
-      "bytes": 4509
+      "sha256": "c3bc5fa5794479f0287358f3e9e7c55dc89fb3566baac881e19bfc54671c9b9f",
+      "bytes": 5829
     },
     {
       "path": "README.md",
-      "sha256": "831cb28a759e7c57196de3ab88e86e6dd3a7f95d56e2d7fd27dcb2879ed519b2",
-      "bytes": 5548
+      "sha256": "c322c39b867c57d16f1b09d300165960c54388a4531fee7e7c7fba8235b4aff7",
+      "bytes": 6788
     },
     {
       "path": "VERSION",
-      "sha256": "1575e1af4a95f12f70b4ee6a6adce8160953d93ea17dc2611b90883ccc3ad3b8",
+      "sha256": "1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d",
       "bytes": 6
     },
     {
       "path": "docs/compatibility.md",
-      "sha256": "367a4fbf6b800d0462a7b4a7038240a8ef0ef1562b61fd8c35310f7437823887",
-      "bytes": 5277
+      "sha256": "b7d5e196b7a337e6b8f99d23fbe0954fba402236732effae6ee84ec36ca3d3c4",
+      "bytes": 8814
     },
     {
       "path": "docs/maintaining-lessons.md",
@@ -148,13 +148,68 @@
     },
     {
       "path": "lessons/03-inspiration/README.md",
-      "sha256": "120931fdc2cf5bf746a6b1fd73bbbe12638958f64a655587217572612f00a303",
-      "bytes": 625
+      "sha256": "32c0c151654f87d66cb19452448496983a6bfd60562900198e9feb52bd8a8b40",
+      "bytes": 1472
+    },
+    {
+      "path": "lessons/03-inspiration/downloads/reference-checklist.pdf",
+      "sha256": "4092ee2a0a3658c78b68e8d505ce8e26a6cae5a7dc474aa561a9b1024d01d4fb",
+      "bytes": 65015
+    },
+    {
+      "path": "lessons/03-inspiration/lesson.md",
+      "sha256": "f3095c21c147c96151620434e5a297b0aeeb50b1d142217471eb3d54d70878a0",
+      "bytes": 6557
+    },
+    {
+      "path": "lessons/03-inspiration/start.en.txt",
+      "sha256": "efbc6bf8f7a1211e8c597b3bcfeb68027059df5c4d668a5efceea1207bd042db",
+      "bytes": 939
+    },
+    {
+      "path": "lessons/03-inspiration/start.ru.txt",
+      "sha256": "91f62bea26c95d2972b0b1863d687ac0d5b8bbc2f43960d7aae4c3429432e59c",
+      "bytes": 1742
+    },
+    {
+      "path": "lessons/03-inspiration/troubleshooting.md",
+      "sha256": "9307fd9f25f78051c12d6766e4f42e6af071aeeffa9e1bbcabd8f0c07c88299f",
+      "bytes": 7888
+    },
+    {
+      "path": "lessons/03-inspiration/workflow.en.txt",
+      "sha256": "28713fdc4f78c7da02cb4ee7c996da5162d5234e3acdda73943bb0fc4f2aa7a0",
+      "bytes": 58060
     },
     {
       "path": "lessons/04-reference-analysis/README.md",
-      "sha256": "0162124b442c0e97cea0f87b7b0bf2e5a094309de42011b71eb82b56b2e2858e",
-      "bytes": 616
+      "sha256": "f55a4e3fe0a33c4306e38ebe5c9c66d7b557409222d8579bf196fb9d3685b7e6",
+      "bytes": 1333
+    },
+    {
+      "path": "lessons/04-reference-analysis/lesson.md",
+      "sha256": "3120fb5cbc5e881d1cdba7b03e32bfab6a6062910e32595c3bd7828efca26ff3",
+      "bytes": 5885
+    },
+    {
+      "path": "lessons/04-reference-analysis/start.en.txt",
+      "sha256": "e918b11a3be982d579aadb92503a591214910d4762b41950749dafa12ced382a",
+      "bytes": 952
+    },
+    {
+      "path": "lessons/04-reference-analysis/start.ru.txt",
+      "sha256": "b5b39f8de1b85d478492d5d8812d8f3942d6a25bb10d8e2b2a0dad2caafcb5f0",
+      "bytes": 1803
+    },
+    {
+      "path": "lessons/04-reference-analysis/troubleshooting.md",
+      "sha256": "c0150cf7e351339d48d323ae58a1bbbd9eac7efdb7933661bb766507817c73a7",
+      "bytes": 2182
+    },
+    {
+      "path": "lessons/04-reference-analysis/workflow.en.txt",
+      "sha256": "360ec7a3b595dd9c5581aa49301173b7c08e4b5c88358688e693b5efba36711e",
+      "bytes": 33487
     },
     {
       "path": "lessons/05-scripts/README.md",
@@ -183,8 +238,8 @@
     },
     {
       "path": "lessons/README.md",
-      "sha256": "18f54723127b3f13ad3e8de61c0b811c93f8e8ac8937bb8448899b8b08a8bbb3",
-      "bytes": 2793
+      "sha256": "2b0e2bd9f440e00a8e3360f2b6375388228131a5acd03203a824cabf1c2ecba5",
+      "bytes": 3571
     },
     {
       "path": "templates/lesson-template.md",

@@ -1,0 +1,9 @@
+Read the entire attached workflow.en.txt and run AVA Lesson 4, Analyze and Adapt Ideas, with me.
+
+Use my supplied Lesson 3 content-context file. If an input is missing, ask for that exact file, its contents or its path. Do not substitute other chats or personal files.
+
+Use real question cards when available, one at a time, and wait for my actual answer. Accept ordinary messages and dictated notes. Preserve my goal, priorities, full audience task map and the complete selected reference list. Reuse my viewing notes and do not reduce the scope without my choice.
+
+Separate what the sources show from hypotheses and unknowns. If a video is inaccessible, ask for the smallest missing source input in normal chat. Adapt the ideas using my own facts, examples and practical production options. Publication-facing ideas default to English.
+
+After I confirm the complete idea set, create and check the four deliverables in a new output folder. Start now.

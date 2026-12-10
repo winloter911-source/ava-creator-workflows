@@ -1,0 +1,78 @@
+# Lesson 4 — Analyze and Adapt Ideas
+
+You saved a video because something about it worked for you. Then you sit down to make your own version, and the choices get harder.
+
+Which part should you keep? What should change? What can you honestly show from your own work?
+
+This lesson turns those questions into a practical brief. You will take the references from Lesson 3, identify the useful parts and build ideas around your audience, your examples and your goal.
+
+**Your result:** an Idea Blueprint with reference breakdowns, adapted video ideas and a clear starting point for scriptwriting.
+
+## 1. Find the useful part
+
+A reference can help with the topic, the opening, the explanation or the way something is shown. Be specific about which one you want to learn from.
+
+Meet Alex, our fictional web designer. Alex saved a video that opens with a finished result, then explains three choices behind it. Alex could use that sequence to show a quote form from a real website project and explain why each field is there.
+
+The reference supplies a way to organize the explanation. Alex supplies the project, the decisions and the facts.
+
+Write down what you can actually observe: “The finished result appears before the explanation.” Then keep the interpretation separate: “That may help viewers understand the point sooner.” The video's view count cannot tell you that the opening caused its performance.
+
+## 2. Look at the whole video
+
+The workflow uses eight lenses: **topic and promise, shooting and light, delivery, caption, viewer action, body structure, opening and editing.**
+
+You won't answer eight repetitive questions for every video. The chat fills in what the source supports, uses your existing notes and asks about details that would change your idea.
+
+A link may not give the chat access to the video itself. If it cannot inspect an important part, it will ask for the smallest useful input: the video, a transcript, screenshots or your viewing notes. Unknown details stay visible. A caption alone cannot establish the spoken opening or editing rhythm.
+
+Start with one example to learn the method, then apply it to the rest. All references you selected in Lesson 3 stay in scope unless you change that decision. Two videos can share a visual format and still teach different things.
+
+## 3. Make the idea yours
+
+For each reference, decide what to **keep, change, add and simplify**.
+
+Alex keeps the result-first structure. The topic becomes a cleaning business's quote form. Alex adds a real project example and explains the decisions in their own words. A screen recording and a simple voiceover are enough to demonstrate it.
+
+For your ideas, the workflow will ask what you can already show: a project, a process, a demonstration, an experience or a useful explanation. It will also keep track of anything you still need to create.
+
+If a creator says they learned something over seven years, that is their experience. Your version needs a claim your own material supports. The strongest starting point may be as simple as showing a real decision and explaining it clearly.
+
+A complicated effect can stay on your future practice list. Choose an achievable format for the idea you want to make now.
+
+## 4. Turn the idea into a useful brief
+
+Each approved idea will have a viewer question, a clear promise, your own example, a short sequence of meaningful points, a practical format and one appropriate next action for the viewer.
+
+For Alex, the brief could be:
+
+> **Working title:** What belongs on your cleaning quote form?
+> **Viewer question:** What should a customer tell me before I prepare a quote?
+> **Own material:** A form from Alex's real project, with permission to show it.
+> **Sequence:** Show the form → explain the fields → show how the answers help prepare a quote.
+> **Format:** Screen recording with voiceover.
+> **Next action:** Invite viewers to ask about a website project through Alex's existing inquiry route.
+
+This is a fictional example. Its claims and materials belong to Alex; your brief will use yours.
+
+The workflow also marks whether an idea is ready for scriptwriting or still needs material or source access. You can keep useful ideas while being honest about what is missing.
+
+## 5. Run your workflow
+
+Download the [Lesson 4 workflow](workflow.en.txt). Open a new Codex desktop chat and attach it with your own Lesson 3 `content-context.txt` or `content-context.json`. One context file is enough. Use the [launch message](start.en.txt).
+
+The five steps are **Your Collection → Understand the References → Make the Ideas Yours → Shape Your Next Videos → Your Idea Blueprint.**
+
+The workflow reuses your goal, priorities, audience task map, selected references and viewing notes. Publication-facing ideas default to English. You can discuss the work in your preferred language and dictate normal messages if your app supports it.
+
+If the chat needs source material, provide the specific input it asks for. You can describe several videos in one message by their reference IDs. Keep your existing notes; you don't need to repeat completed work.
+
+## 6. Check your next step
+
+Before confirming, check that every reference in your agreed scope has a clear analysis or adaptation decision. Every approved idea should connect to an audience task and name your own contribution.
+
+Save **idea-blueprints.pdf**, updated **content-context.txt**, **content-context.json** and **community-card.txt**. The files carry the full set of ideas forward, including any material you still need.
+
+Your lesson is complete when you have confirmed the set, all four files are checked and at least one idea has enough honest material for scriptwriting. If important source material is missing, keep that part pending rather than guessing.
+
+Bring your updated context to Lesson 5. That is where we will turn the briefs into scripts you can record.
