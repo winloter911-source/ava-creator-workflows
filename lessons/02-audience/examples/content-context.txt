@@ -1,0 +1,113 @@
+AUDIENCE PASSPORT - AVA - LESSON 2
+FICTIONAL TEACHING EXAMPLE - NOT A REAL PARTICIPANT CASE
+Status: fictional_demo
+Workflow: ava.lesson-02.en/0.2.0
+Participant: Alex (fictional)
+
+CARRIED DIRECTION AND STARTING POINT
+Topic: Websites for local service businesses
+Publishing: Publishing inconsistently
+Audience size: Under 1,000 followers
+Current audience fit: Mixed; relevance has not been systematically checked
+Challenge: Has work to show, but few inquiries come from the blog and topics feel random
+Offer: Designing a first website for a local service business
+Offer readiness: Ready service
+Available evidence: Two completed website projects; The process of planning a website structure
+Goal: I create content about first websites to receive suitable inquiries from owners of small local cleaning businesses.
+Priorities: Inquiries and leads > Relevant followers > Expertise and trust
+Reason: Build a more consistent way for suitable potential clients to discover the service
+Review horizon: Review these decisions after 30 days; this is not a promised outcome
+Viewer next step: Send a message describing the website project
+Readiness: Messaging is available; the profile instruction and first response still need to be prepared
+Indicator: Inquiries whose needs fit the service, with their source recorded
+Baseline: unknown
+Numeric target: not set
+
+CHOSEN FIRST AUDIENCE - DECISION, NOT VALIDATION
+Owners of small local cleaning businesses preparing their first website
+Role: The business owner is the intended viewer and potential buyer of the website service
+Why: A first website fits the service Alex offers; the cleaning-business focus is a chosen starting hypothesis
+
+WORKING AUDIENCE HYPOTHESES
+Situation [hypothesis]: They are launching a local cleaning service and preparing a first website
+Desired Progress [hypothesis]: Help potential customers understand the services and service area, then request a quote
+Current Route [hypothesis]: They may rely on a social profile and individual messages to explain the service
+Main Obstacle [hypothesis]: They are unsure which information, pages and quote-request details their first website needs
+
+PRELIMINARY CONTENT QUESTIONS - HYPOTHESES
+What does a first cleaning-business website need?
+How should a cleaning business explain its service area?
+What information should a cleaning quote form ask for?
+First focus: What information should a cleaning quote form ask for?
+
+AUTHOR CONTRIBUTION
+Demonstrate a possible quote form and explain its choices, drawing on website-planning experience without claiming cleaning-industry results
+
+BASIS
+[participant_reported] Two completed website projects and a website-planning process. Source: Carried from fictional Alex's Lesson 1 profile; no cleaning-business project has been established
+[hypothesis] The selected audience situations and questions are untested. Source: No audience-specific observations have been supplied in this fictional example
+
+REFERENCE CRITERIA
+Include:
+Addresses owners preparing a first website for a small service business
+Explains a practical choice such as service information, service area or requesting a quote
+Offers an idea Alex can adapt using an honest demonstration or relevant project experience
+Exclude:
+Advanced coding tutorials aimed at experienced web developers are outside the initial audience focus
+Format only: A video for another audience may inspire presentation, but does not establish demand from this audience
+
+AUDIENCE CONTEXT
+Role: Owners preparing a website for their own local cleaning business [decision]
+Intended Use: Use the site to explain the service and receive suitable quote requests [hypothesis]
+Starting Stage: Preparing a first website while launching the service [hypothesis]
+
+CHOSEN APPROACH
+Three starter questions are not the full scope of the website service. Alex has chosen a starting topic; demand and the relative importance of the questions remain untested.
+Alex chooses the quote-form question as a practical starting demonstration, not as a proven highest-demand need
+
+TASKS TO CONTENT - WORKING HYPOTHESES
+Task: Decide what the first website should include
+Desired change: Know which information to prepare before building the site
+Obstacle: Uncertainty about necessary pages and information
+Possible demonstration: Proposed: an annotated outline for a simple service website
+Reference direction: First-website content checklists for small service-business owners
+Task: Explain where the cleaning service is available
+Desired change: Help visitors understand whether their area is covered
+Obstacle: unknown
+Possible demonstration: Proposed: two ways to present a service area on a page
+Reference direction: Service-area explanations for local business websites
+Task: Choose useful questions for a quote form
+Desired change: Collect the information needed to discuss a cleaning request
+Obstacle: Uncertainty about which details to ask for
+Possible demonstration: Proposed: a sample quote form with an explanation of each field
+Reference direction: Quote-request form decisions explained to business owners
+
+SEARCH DIRECTIONS
+First-website content checklists for small service-business owners
+Service-area explanations for local business websites
+Quote-request form decisions explained to business owners
+Hypothetical video: what a cleaning-business quote form should ask. Addresses a practical first-website decision for the chosen viewer.
+Hypothetical video: advanced JavaScript form validation for developers. Explains implementation to developers rather than a website decision to business owners.
+
+STILL UNKNOWN
+Whether cleaning-business owners recognize these proposed questions as important
+Whether their current route and main obstacle match these assumptions
+Which existing project can illustrate the relevant choices without implying industry-specific results
+How many suitable inquiries currently arrive, and from which sources?
+
+CHANGES FROM LESSON 1
+hypotheses.audience: Owners of local service businesses who need their first website => Owners of small local cleaning businesses preparing their first website. Choose one initial audience in the fictional scenario; this is not audience validation
+decisions.goal_statement: I create content about websites to receive inquiries from local service-business owners who need their first site. => I create content about first websites to receive suitable inquiries from owners of small local cleaning businesses.. Make the chosen audience explicit; the primary goal remains leads
+decisions.immediate_milestone: Clarify one priority type of service business and the task that makes a first website useful => Collect relevant references in Inspiration using the audience criteria below. Carry the fictional example into the reference-search lesson
+
+RESOLVED BY A WORKING CHOICE
+Which type of service business should be the first priority? Owners of small local cleaning businesses preparing their first website [decision]
+
+NEXT STEP
+Next lesson: Find References in Inspiration
+Immediate milestone: Collect relevant references in Inspiration using the audience criteria below
+Bring this updated context into Lesson 3 to collect references using the stated criteria
+Prepare a clear instruction for messaging and a useful first response
+Record the starting level of suitable inquiries and how their sources will be tracked
+Optionally note questions or responses that support or challenge the audience assumptions as work continues
+Video volume and mix: To be decided in later steps

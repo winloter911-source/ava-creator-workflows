@@ -2,6 +2,8 @@
 
 This is a writing template for a new AVA lesson. Replace the prompts below with the actual lesson content; participants should receive a complete explanation and exercise.
 
+Standing style: Alex Hormozi, following Roman's selected Mozi Money Minute references. Use a recognizable problem, a concrete benefit, one worked example and a clear action. Write short, connected paragraphs in direct conversational English; vary the rhythm and remove filler. The narrator is Roman. Personal stories and results must come from supplied facts, and fictional examples must be labeled. This style applies to every new lesson without another style-selection step.
+
 ## Opening
 
 Start with a situation the participant recognizes. Explain which decision or task the lesson helps with and show the result they will keep. Use only supplied personal experience or an explicitly fictional example.

@@ -2,7 +2,7 @@
 
 Practical lessons for turning content ideas into a repeatable process. Start by deciding what your content should achieve.
 
-The [course map](lessons/README.md) shows the full sequence. Lesson 1 has materials available; the remaining lesson folders describe the planned steps.
+The [course map](lessons/README.md) shows the full sequence. Lessons 1 and 2 include written lessons, workflows and examples. Lessons 3–9 describe the planned steps.
 
 ## Start with Lesson 1
 
@@ -73,7 +73,13 @@ The main materials are in English. You can ask the facilitator to use another la
 
 This release targets Codex desktop. See [compatibility and validation](docs/compatibility.md) before using another app. A link to a workflow does not install native question cards in an app that lacks them.
 
-Release 1.0.0. [Change history](CHANGELOG.md).
+Release 1.1.0. [Change history](CHANGELOG.md).
+
+## Continue with Lesson 2
+
+**[Understand Your Audience](lessons/02-audience/lesson.md)** uses your own Lesson 1 passport to choose one priority audience, explore what matters to them and define criteria for useful references. You keep an Audience Passport and updated context for Lesson 3.
+
+Attach the [Lesson 2 workflow](lessons/02-audience/workflow.en.txt) and your own `content-context.txt` or `content-context.json`, then use its [launch message](lessons/02-audience/start.en.txt). Two Russian runs are complete; the current workflow adds small refinements from the second review. See [validation notes](docs/compatibility.md) for what was tested and what remains.
 
 ## Maintaining the materials
 

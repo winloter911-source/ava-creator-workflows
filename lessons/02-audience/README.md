@@ -1,9 +1,15 @@
-# Lesson 2 Understand Your Audience
+# Lesson 2 — Understand Your Audience
 
-Status: planned. The guided workflow and finished lesson are not available yet.
+Choose one audience for your first content cycle, understand the situation that makes your content relevant and connect their questions to your experience. Bring your own Content Passport from Lesson 1.
 
-Bring your Content Passport from Lesson 1. Choose one type of viewer to focus on first, describe the task they want to solve and explore what makes that task difficult. Separate experience with real people from assumptions that still need checking.
+- [Read the lesson](lesson.md)
+- [Download the guided workflow](workflow.en.txt)
+- [Copy the launch message](start.en.txt)
+- [See a fictional Audience Passport](examples/audience-passport.pdf)
+- [Get help](troubleshooting.md)
 
-You will keep an audience brief and criteria for choosing relevant references. The lesson is complete when you can explain who you help, which task matters to them and how that connects to your content goal.
+You keep an Audience Passport PDF, updated context in text and JSON, and a short community card. The lesson is complete when you can explain whom you want to reach, what matters to them and how that connects to your content goal.
+
+Preparation status: two Russian runs completed, most recently with 0.2.0. Current revision 0.2.1 clarifies map presentation and JSON structure; those refinements still need an execution check. See [compatibility and validation](../../docs/compatibility.md).
 
 [Back to the course map](../README.md).

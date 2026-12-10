@@ -1,5 +1,5 @@
 {
-  "release": "1.0.0",
+  "release": "1.1.0",
   "files": [
     {
       "path": ".gitattributes",
@@ -13,28 +13,28 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "c0a3e7146ebe63c9c6a1f057b4851396771764390bb837062199dbcc3abfa8d2",
-      "bytes": 2319
+      "sha256": "3af22ad73f0c8b87561a451fe81272beb4d10d8bb3ef1b6082ec7ce4e3842a9f",
+      "bytes": 2858
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "9a6f29d39deb683e7368bfa476d2ba4b8107b2968fc505d070eca7803a4424a3",
-      "bytes": 1086
+      "sha256": "cbd7c5d3f360348d09decc0f426056946717e1117991caa2b2fe194848cbf103",
+      "bytes": 4509
     },
     {
       "path": "README.md",
-      "sha256": "227d2c207c7dc934d66cb1314eb611d587d491d5287016be9ce72b385b5cf650",
-      "bytes": 4862
+      "sha256": "831cb28a759e7c57196de3ab88e86e6dd3a7f95d56e2d7fd27dcb2879ed519b2",
+      "bytes": 5548
     },
     {
       "path": "VERSION",
-      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+      "sha256": "1575e1af4a95f12f70b4ee6a6adce8160953d93ea17dc2611b90883ccc3ad3b8",
       "bytes": 6
     },
     {
       "path": "docs/compatibility.md",
-      "sha256": "e2de9a8046ddc1df0ef2ffb7ff28ecf2cdb98829f74fd76f982b4afeba0301d0",
-      "bytes": 1868
+      "sha256": "367a4fbf6b800d0462a7b4a7038240a8ef0ef1562b61fd8c35310f7437823887",
+      "bytes": 5277
     },
     {
       "path": "docs/maintaining-lessons.md",
@@ -103,8 +103,48 @@
     },
     {
       "path": "lessons/02-audience/README.md",
-      "sha256": "a00e04811940e399668fe6f0ac38d22688f2dc16559fd096a6dc842993b7bd94",
-      "bytes": 617
+      "sha256": "312ae0223e6f5d01a3ba61822bc9079d7efa07a079e4a19e4656ecbe3acf0c4b",
+      "bytes": 1002
+    },
+    {
+      "path": "lessons/02-audience/examples/audience-passport.pdf",
+      "sha256": "9c92234d8af2327969624c0823a8702cf17fed62439310e770b0633603140ce1",
+      "bytes": 68617
+    },
+    {
+      "path": "lessons/02-audience/examples/community-card.txt",
+      "sha256": "d97b8eff436ac6cca833047c00d137ecf1e1d7b7e95a7c627eba3764e4fb7f48",
+      "bytes": 586
+    },
+    {
+      "path": "lessons/02-audience/examples/content-context.json",
+      "sha256": "2cf01575d54e3d102b2b7e6f7af7edf7a67eda2e2bdc9a4b5051e32f11c0e261",
+      "bytes": 12134
+    },
+    {
+      "path": "lessons/02-audience/examples/content-context.txt",
+      "sha256": "b490dc2234930ca43528ab0e0d119062a350300129bc4184e9b62d709a489388",
+      "bytes": 7507
+    },
+    {
+      "path": "lessons/02-audience/lesson.md",
+      "sha256": "09f42fd5f634eac81d44a2be06e78d8d3b522cde0a2728ec91cd49bf440da481",
+      "bytes": 5706
+    },
+    {
+      "path": "lessons/02-audience/start.en.txt",
+      "sha256": "a508a5f1d7d00ae1603d913c1b14fa0147693e90267274e3a6b4cf2a8db98ff1",
+      "bytes": 1279
+    },
+    {
+      "path": "lessons/02-audience/troubleshooting.md",
+      "sha256": "b28ceb434bedef9e7f924be077fccd8ac3e8827c7caadf72fe0a0c277dc2c920",
+      "bytes": 3257
+    },
+    {
+      "path": "lessons/02-audience/workflow.en.txt",
+      "sha256": "66cb0ad990645edb266effc82d2f0dddcd4d3ef95d3a94e1377c1c65aafcc828",
+      "bytes": 39915
     },
     {
       "path": "lessons/03-inspiration/README.md",
@@ -143,13 +183,13 @@
     },
     {
       "path": "lessons/README.md",
-      "sha256": "04668671d021f1fa35b3ad4fe6602cb3d73eeb3a03bcef16aee2abd63fb2b4d7",
-      "bytes": 2286
+      "sha256": "18f54723127b3f13ad3e8de61c0b811c93f8e8ac8937bb8448899b8b08a8bbb3",
+      "bytes": 2793
     },
     {
       "path": "templates/lesson-template.md",
-      "sha256": "e6792267d9e71b09db9bd4f88a6c8c2d8263dd7ca5c954476d9fc02bdb245e0b",
-      "bytes": 1226
+      "sha256": "05f6a1a77c02f55b290c8114370bb4e1543abcd856de44ace2d9d3ee23320cce",
+      "bytes": 1704
     }
   ]
 }

@@ -1,0 +1,236 @@
+{
+  "schema_version": "ava.content-passport/1.1",
+  "workflow_version": "ava.lesson-02.en/0.2.0",
+  "lesson": 2,
+  "language": "en",
+  "created_at": null,
+  "status": "fictional_demo",
+  "source_note": "Fictional teaching example. Not a real participant case or a claim about AVA results.",
+  "participant_name": "Alex",
+  "self_reported": {
+    "topic": "Websites for local service businesses",
+    "publishing_stage": "Publishing inconsistently",
+    "audience_size": "Under 1,000 followers",
+    "audience_relevance": "Mixed; relevance has not been systematically checked",
+    "current_challenge": "Has work to show, but few inquiries come from the blog and topics feel random",
+    "offer_status": "Ready service",
+    "offer_description": "Designing a first website for a local service business",
+    "available_evidence": [
+      "Two completed website projects",
+      "The process of planning a website structure"
+    ]
+  },
+  "decisions": {
+    "goal_statement": "I create content about first websites to receive suitable inquiries from owners of small local cleaning businesses.",
+    "primary_goal": {
+      "goal_id": "leads",
+      "label": "Inquiries and leads",
+      "reason": "Build a more consistent way for suitable potential clients to discover the service"
+    },
+    "supporting_priorities": [
+      {
+        "goal_id": "audience",
+        "label": "Relevant followers"
+      },
+      {
+        "goal_id": "trust",
+        "label": "Expertise and trust"
+      }
+    ],
+    "review_horizon": "Review these decisions after 30 days; this is not a promised outcome",
+    "immediate_milestone": "Collect relevant references in Inspiration using the audience criteria below",
+    "viewer_next_step": "Send a message describing the website project",
+    "viewer_next_step_readiness": "Messaging is available; the profile instruction and first response still need to be prepared",
+    "main_indicator": "Inquiries whose needs fit the service, with their source recorded",
+    "baseline": null,
+    "numeric_target": null
+  },
+  "hypotheses": {
+    "audience": "Owners of small local cleaning businesses preparing their first website",
+    "recommended_direction": "Explain practical first-website decisions to this audience, using honest demonstrations and relevant project examples"
+  },
+  "open_questions": [
+    "Whether cleaning-business owners recognize these proposed questions as important",
+    "Whether their current route and main obstacle match these assumptions",
+    "Which existing project can illustrate the relevant choices without implying industry-specific results",
+    "How many suitable inquiries currently arrive, and from which sources?"
+  ],
+  "next_actions": [
+    "Bring this updated context into Lesson 3 to collect references using the stated criteria",
+    "Prepare a clear instruction for messaging and a useful first response",
+    "Record the starting level of suitable inquiries and how their sources will be tracked",
+    "Optionally note questions or responses that support or challenge the audience assumptions as work continues"
+  ],
+  "next_lesson": "Find References in Inspiration",
+  "content_volume_and_mix": "To be decided in later steps",
+  "source_context": {
+    "source_mode": "provided",
+    "schema_version": "ava.content-passport/1.0",
+    "workflow_version": "ava.lesson-01.en/1.0.0",
+    "status": "fictional_demo",
+    "source_lesson": 1
+  },
+  "audience_brief": {
+    "priority_audience": "Owners of small local cleaning businesses preparing their first website",
+    "audience_role": "The business owner is the intended viewer and potential buyer of the website service",
+    "focus_reason": "A first website fits the service Alex offers; the cleaning-business focus is a chosen starting hypothesis",
+    "current_audience_fit": "Mixed; relevance has not been systematically checked",
+    "situation": {
+      "text": "They are launching a local cleaning service and preparing a first website",
+      "basis": "hypothesis",
+      "source": "Proposed starting assumption in this fictional example; not checked with this audience"
+    },
+    "desired_progress": {
+      "text": "Help potential customers understand the services and service area, then request a quote",
+      "basis": "hypothesis",
+      "source": "Proposed starting assumption in this fictional example; not checked with this audience"
+    },
+    "current_route": {
+      "text": "They may rely on a social profile and individual messages to explain the service",
+      "basis": "hypothesis",
+      "source": "Proposed starting assumption in this fictional example; not checked with this audience"
+    },
+    "main_obstacle": {
+      "text": "They are unsure which information, pages and quote-request details their first website needs",
+      "basis": "hypothesis",
+      "source": "Proposed starting assumption in this fictional example; not checked with this audience"
+    },
+    "questions": [
+      {
+        "text": "What does a first cleaning-business website need?",
+        "basis": "hypothesis",
+        "source": "Proposed starting assumption in this fictional example; not checked with this audience"
+      },
+      {
+        "text": "How should a cleaning business explain its service area?",
+        "basis": "hypothesis",
+        "source": "Proposed starting assumption in this fictional example; not checked with this audience"
+      },
+      {
+        "text": "What information should a cleaning quote form ask for?",
+        "basis": "hypothesis",
+        "source": "Proposed starting assumption in this fictional example; not checked with this audience"
+      }
+    ],
+    "first_content_question": "What information should a cleaning quote form ask for?",
+    "author_contribution": "Demonstrate a possible quote form and explain its choices, drawing on website-planning experience without claiming cleaning-industry results",
+    "evidence": [
+      {
+        "claim": "Two completed website projects and a website-planning process",
+        "basis": "participant_reported",
+        "source": "Carried from fictional Alex's Lesson 1 profile; no cleaning-business project has been established"
+      },
+      {
+        "claim": "The selected audience situations and questions are untested",
+        "basis": "hypothesis",
+        "source": "No audience-specific observations have been supplied in this fictional example"
+      }
+    ],
+    "reference_criteria": {
+      "include": [
+        "Addresses owners preparing a first website for a small service business",
+        "Explains a practical choice such as service information, service area or requesting a quote",
+        "Offers an idea Alex can adapt using an honest demonstration or relevant project experience"
+      ],
+      "exclude": [
+        "Advanced coding tutorials aimed at experienced web developers are outside the initial audience focus"
+      ],
+      "format_only": "A video for another audience may inspire presentation, but does not establish demand from this audience",
+      "search_directions": [
+        "First-website content checklists for small service-business owners",
+        "Service-area explanations for local business websites",
+        "Quote-request form decisions explained to business owners"
+      ],
+      "illustrative_fit": {
+        "example": "Hypothetical video: what a cleaning-business quote form should ask",
+        "reason": "Addresses a practical first-website decision for the chosen viewer"
+      },
+      "illustrative_nonfit": {
+        "example": "Hypothetical video: advanced JavaScript form validation for developers",
+        "reason": "Explains implementation to developers rather than a website decision to business owners"
+      }
+    },
+    "uncertainties": [
+      "Whether cleaning-business owners recognize these proposed questions as important",
+      "Whether their current route and main obstacle match these assumptions",
+      "Which existing project can illustrate the relevant choices without implying industry-specific results"
+    ],
+    "audience_context": {
+      "role": {
+        "text": "Owners preparing a website for their own local cleaning business",
+        "basis": "decision",
+        "source": "Chosen audience in this fictional example"
+      },
+      "intended_use": {
+        "text": "Use the site to explain the service and receive suitable quote requests",
+        "basis": "hypothesis",
+        "source": "Proposed starting assumption in this fictional example; not checked with this audience"
+      },
+      "starting_stage": {
+        "text": "Preparing a first website while launching the service",
+        "basis": "hypothesis",
+        "source": "Proposed starting assumption in this fictional example; not checked with this audience"
+      }
+    },
+    "exploration_mode": "focus_known_priority",
+    "scope_note": "Three starter questions are not the full scope of the website service. Alex has chosen a starting topic; demand and the relative importance of the questions remain untested.",
+    "first_content_question_reason": "Alex chooses the quote-form question as a practical starting demonstration, not as a proven highest-demand need",
+    "task_map": [
+      {
+        "audience_task": "Decide what the first website should include",
+        "desired_change": "Know which information to prepare before building the site",
+        "obstacle": "Uncertainty about necessary pages and information",
+        "basis": "hypothesis",
+        "source": "Untested assumption in this fictional example",
+        "possible_demonstration": "Proposed: an annotated outline for a simple service website",
+        "reference_direction": "First-website content checklists for small service-business owners"
+      },
+      {
+        "audience_task": "Explain where the cleaning service is available",
+        "desired_change": "Help visitors understand whether their area is covered",
+        "obstacle": null,
+        "basis": "hypothesis",
+        "source": "Untested assumption in this fictional example",
+        "possible_demonstration": "Proposed: two ways to present a service area on a page",
+        "reference_direction": "Service-area explanations for local business websites"
+      },
+      {
+        "audience_task": "Choose useful questions for a quote form",
+        "desired_change": "Collect the information needed to discuss a cleaning request",
+        "obstacle": "Uncertainty about which details to ask for",
+        "basis": "hypothesis",
+        "source": "Untested assumption in this fictional example",
+        "possible_demonstration": "Proposed: a sample quote form with an explanation of each field",
+        "reference_direction": "Quote-request form decisions explained to business owners"
+      }
+    ],
+    "other_tasks": []
+  },
+  "decision_history": [
+    {
+      "field": "hypotheses.audience",
+      "previous": "Owners of local service businesses who need their first website",
+      "current": "Owners of small local cleaning businesses preparing their first website",
+      "reason": "Choose one initial audience in the fictional scenario; this is not audience validation"
+    },
+    {
+      "field": "decisions.goal_statement",
+      "previous": "I create content about websites to receive inquiries from local service-business owners who need their first site.",
+      "current": "I create content about first websites to receive suitable inquiries from owners of small local cleaning businesses.",
+      "reason": "Make the chosen audience explicit; the primary goal remains leads"
+    },
+    {
+      "field": "decisions.immediate_milestone",
+      "previous": "Clarify one priority type of service business and the task that makes a first website useful",
+      "current": "Collect relevant references in Inspiration using the audience criteria below",
+      "reason": "Carry the fictional example into the reference-search lesson"
+    }
+  ],
+  "resolved_questions": [
+    {
+      "question": "Which type of service business should be the first priority?",
+      "resolution": "Owners of small local cleaning businesses preparing their first website",
+      "basis": "decision"
+    }
+  ]
+}
