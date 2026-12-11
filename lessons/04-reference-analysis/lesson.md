@@ -4,11 +4,11 @@ You saved a video because something about it worked for you. Then you sit down t
 
 Which part should you keep? What should change? What can you honestly show from your own work?
 
-This lesson turns those questions into a practical brief. You will take the references from Lesson 3, identify the useful parts and build ideas around your audience, your examples and your goal.
+This lesson turns those questions into a practical brief. Your AI assistant studies the references from Lesson 3 and drafts the breakdown. You decide what fits your audience and add the examples that make the ideas yours.
 
 **Your result:** an Idea Blueprint with reference breakdowns, adapted video ideas and a clear starting point for scriptwriting.
 
-**Time:** Plan for **60–90 minutes of active work** for a collection of around six references, with viewing notes or source material ready.
+**Time:** Plan for **60–90 minutes of active analysis work** for around six references with source material ready. If this is your first setup, allow another **5–15 minutes of active setup**: **65–105 minutes total**, plus download and processing time.
 
 - **5 min — Check your collection:** confirm the references, audience tasks and direction.
 - **20–30 min — Study the references:** identify the useful elements and what the sources actually show.
@@ -16,7 +16,15 @@ This lesson turns those questions into a practical brief. You will take the refe
 - **15–20 min — Shape your next videos:** build practical idea briefs and an order for scriptwriting.
 - **5–10 min — Review your Blueprint:** confirm the set and save your results.
 
-This is a planning estimate for the first pilot. Allow extra active time to obtain missing source material or create a demonstration. Downloading, tool or model setup, transcription, AI replies and file generation can add waiting time. A larger collection can take longer. Keep the full agreed scope and split the work across sessions when needed.
+These are planning estimates for the first pilot. Package/model downloads, installation processing, transcription, AI replies and file generation add variable waiting time. Missing source material, a new demonstration or a larger collection can add active work. Keep the full agreed scope and split the work across sessions when needed.
+
+## Let the assistant get ready
+
+The lesson starts by checking what is already available on your computer. If something is missing, the chat shows you a short setup plan and offers to install it. You approve the plan once, and the assistant handles the commands and checks.
+
+The tools have simple jobs: get the reference video, prepare useful frames and turn speech into a timestamped transcript. The default kit uses an AVA analysis skill, yt-dlp, FFmpeg and local Whisper transcription. The speech model is roughly a half-gigabyte download, plus the software it needs. The default route does not require a paid transcription subscription.
+
+Once setup passes a short test, the assistant starts the first breakdown. It remembers the working setup for later runs. You keep the same lesson link; there is no separate workflow download or second prompt.
 
 ## 1. Find the useful part
 
@@ -32,9 +40,9 @@ Write down what you can actually observe: “The finished result appears before 
 
 The workflow uses eight lenses: **topic and promise, shooting and light, delivery, caption, viewer action, body structure, opening and editing.**
 
-You won't answer eight repetitive questions for every video. The chat fills in what the source supports, uses your existing notes and asks about details that would change your idea.
+You won't answer eight repetitive questions for every video. The chat inspects the source, fills in the first breakdown and uses your existing notes. You review the useful parts and correct anything that needs your context.
 
-The chat first checks what it can do with your references. When suitable tools are available, it handles the preparation:
+After checking or setting up the tools, the chat handles the preparation and inspection:
 
 - **Get the source.** Use the video you supplied or try to retrieve the exact public reference.
 - **Separate what you hear and see.** Prepare a transcript and useful frames, then inspect the opening, explanation, demonstration and ending.
@@ -44,7 +52,7 @@ You focus on the decisions: what is useful for your audience, what you can show 
 
 For Alex's fictional example, “show the finished form first” becomes a specific choice. The viewer sees the result, hears what problem it solves, then watches Alex explain the fields. Alex can adapt that sequence without recreating the reference's effects.
 
-Access and tools vary. If the chat cannot retrieve or inspect an important part, it asks for the smallest useful input: the video, a transcript, screenshots or your viewing notes. It explains any missing tool before proposing setup. You do not need to install a video-production project to begin the lesson.
+Access can still vary. If Instagram will not provide a particular reference, the chat may ask you for its video file. The installed tools can then do the breakdown. If you choose to continue without setup or a needed source, the chat makes the remaining evidence limits clear.
 
 The breakdown makes its limits clear. A caption cannot establish the spoken opening. Sampled frames cannot establish every movement or sound. Automatic transcripts can get names and numbers wrong. The chat checks important details when it can and keeps uncertainty visible when it cannot.
 
@@ -95,7 +103,7 @@ The five steps are **Your Collection → Understand the References → Make the 
 
 The workflow reuses your goal, priorities, audience task map, selected references and viewing notes. Publication-facing ideas default to English. You can discuss the work in your preferred language and dictate normal messages if your app supports it.
 
-The media-analysis instructions load as part of the workflow; you do not need a second prompt or a manual skill download. If the chat still needs source material, provide the specific input it asks for. You can describe several videos in one message by their reference IDs. Keep your existing notes; you don't need to repeat completed work.
+The analysis instructions and setup are part of the workflow; you do not need a second prompt or a manual skill download. The assistant can install the skill and missing tools after showing the setup plan. If it still needs a source file, provide that specific input. Keep your existing notes; you don't need to repeat completed work.
 
 ## 6. Check your next step
 

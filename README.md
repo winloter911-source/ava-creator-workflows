@@ -4,7 +4,7 @@ Practical lessons for turning content ideas into a repeatable process. Start wit
 
 ## Run a lesson
 
-Open Codex desktop. Copy the single line for your lesson, paste it into the chat and send it. The chat reads the full instructions directly from this public repository and starts the guided lesson. No workflow download, attachment, cloning or installation is required.
+Open Codex desktop. Copy the single line for your lesson, paste it into the chat and send it. The chat reads the full instructions directly from this public repository and starts the guided lesson. You do not download or attach the workflow or clone the repository. Lesson 4 guides a one-time installation of missing media tools when needed; the assistant handles it after showing the setup plan.
 
 Start Lesson 1 in a new chat. For later lessons, you can continue in the same chat with your confirmed passport. In a new chat, provide only your own previous context when asked: paste it, attach your personal TXT or JSON, or give its exact path. Your private answers and output files stay outside this repository.
 
@@ -65,4 +65,4 @@ The main materials are in English. Ask to use another conversation language if y
 
 Use the [maintenance guide](docs/maintaining-lessons.md) and [lesson template](templates/lesson-template.md). Every new executable lesson uses the same one-line link launch and stores all facilitation rules in its complete workflow.
 
-Release 1.4.0. [Change history](CHANGELOG.md).
+Release 1.5.0. [Change history](CHANGELOG.md).

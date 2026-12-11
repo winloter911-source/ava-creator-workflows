@@ -1,5 +1,12 @@
 # Change history
 
+## 1.5.0 — 2026-12-11
+
+- Make guided setup and AI-assisted source inspection the normal Lesson 4 route in workflow `ava.lesson-04.en/0.3.0`. Reuse existing authorization, ask once when needed, install missing components and verify them before drafting the first breakdown.
+- Upgrade the AVA reference-analysis skill to 0.2.0 with a setup guide, pinned entry-package requirements and a local media helper for dependency checks, explicit model download and timestamped transcription. The helper uses a local multilingual Whisper model during inference and refuses transcript overwrites.
+- Keep participant review, original examples, full reference scope and tested card waiting. Preserve the one-line lesson launch; the assistant handles skill installation and supporting files.
+- Add first-use active setup time separately from analysis and waiting. Keep full participant testing and untested platforms explicit in compatibility notes.
+
 ## 1.4.0 — 2026-12-10
 
 - Extend Lesson 4 to workflow `ava.lesson-04.en/0.2.0` with explicit source acquisition, media probing, transcription, frame/video/audio inspection and an evidence-linked beat timeline.

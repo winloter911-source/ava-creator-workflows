@@ -66,6 +66,20 @@ The installed HyperFrames CLI was present, but its conventional cached Whisper r
 
 The skill passed its structural validator. Workflow and packaging checks cover the unchanged card sequence, complete-read markers, supporting links and private-data boundaries. No new completed participant run is claimed.
 
+## Lesson 4 guided installation — release 1.5.0
+
+Workflow `ava.lesson-04.en/0.3.0` makes guided one-time setup and AI-assisted source inspection the normal route. The assistant checks the actual environment, shows a concrete missing-component plan, uses existing authorization or asks once, installs the needed skill/tools/model and verifies them. The core question-card block remains byte-identical to 0.2.0. Limited-evidence analysis is an explicitly chosen alternative rather than the automatic response to missing software.
+
+Skill `ava-reference-video-analysis` 0.2.0 adds setup instructions, entry-package pins and `ava_media.py`. Its commands check local dependencies, explicitly prepare a pinned multilingual Whisper small model, and transcribe with that local model into a new JSON file. Inference does not implicitly download another model. The helper preserves source identity, language, segment/word times and an optional source offset, and refuses to overwrite an existing transcript.
+
+On 11 December 2026, the installation was executed in an isolated environment on macOS arm64 with Python 3.12.16, faster-whisper 1.2.1, PyAV 18.1.1, CTranslate2 4.9.2 and yt-dlp 2026.12.06. Existing FFmpeg/ffprobe 7.0 were reused. The roughly 0.5 GB multilingual model was downloaded from the pinned Systran revision recorded in the helper and loaded on CPU with int8 precision.
+
+The first speech check exposed faster-whisper 1.2.1's incompatibility with PyAV 19. The released requirements pin compatible PyAV 18.1.1; the doctor also identifies this known mismatch and the withdrawn 18.1.0 decoder. This is why package installation and model loading alone are insufficient readiness checks.
+
+A synthetic video with known English speech was transcribed successfully: all 13 expected words matched after punctuation/case normalization. Segment and word timestamps were checked with a 12.5-second source offset. Tests also covered a second reference's separate output, overwrite refusal, no-audio and missing-file errors without fabricated transcript output, and preservation of the original video. Timestamped FFmpeg frames were extracted and the second frame was opened and visually inspected. The script compiled and the skill passed structural validation.
+
+These checks cover local installation and a short synthetic media path. They do not establish general transcription accuracy, access to a real Instagram post, a completed participant lesson or final PDF generation. The Windows/Linux setup guidance has not been executed on those platforms. Full participant testing of the setup card, recovery and revised lesson remains pending.
+
 ## Desktop references
 
 - [Official desktop quickstart](https://learn.chatgpt.com/docs/quickstart)

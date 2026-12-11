@@ -1,25 +1,29 @@
 ---
 name: ava-reference-video-analysis
-description: Inspect supplied short-form video references using accessible source files, frames and transcripts, then produce an evidence-based breakdown for original content adaptation. Use during AVA Lesson 4 or a requested reference analysis; this does not recreate or publish the source video.
+description: Set up missing local tools for AI-assisted short-form video analysis, inspect supplied references using video, frames and speech transcripts, then produce an evidence-based breakdown for original adaptation. Use during AVA Lesson 4 or requested reference analysis; this does not recreate or publish the source video.
 ---
 
 # AVA reference video analysis
 
-Version: 0.1.0.
+Version: 0.2.0.
 
 Help the participant understand what a reference actually contains and what they can learn from it. Prepare the evidence with available tools, inspect it, and connect observations to the participant's stated reason for saving the reference. Downloading a file or generating a transcript is preparation, not a completed analysis.
 
 Keep the lesson's confirmed scope, question-card behavior and output contract. This skill supplies the media procedure; it does not start a second interview, select a smaller collection or authorize publication. Use stable reference IDs and keep participant material private.
 
-## Choose an available route
+## Set up the analysis route
 
 Check once for source-reading tools, a terminal, a video/image viewer, audio listening, FFmpeg/ffprobe, a supported downloader such as yt-dlp, and transcription. A registered skill, an installed CLI and an installed transcription model are different things. Check the actual command help and model availability before claiming a route is ready.
 
-Use existing suitable tools. HyperFrames is optional: its `transcribe` command can use available local speech recognition, while FFmpeg can prepare evidence without a HyperFrames project. Existing `media-use` guidance can help when available. Do not invoke a video-reconstruction workflow, require HyperFrames Pro, create a render project or open a paid generation service for a reference breakdown.
+The normal Lesson 4 route is AI-assisted inspection. When capabilities are missing, read [the one-time setup guide](references/setup.md), prepare a concrete installation summary and install the needed components within the participant's authorization. Use the available skill-installer mechanism to persist this skill. The default local stack is yt-dlp, FFmpeg/ffprobe and faster-whisper with a multilingual small model in an isolated environment. [requirements.txt](requirements.txt) and [the media helper](scripts/ava_media.py) provide the tested entry packages and repeatable readiness/model/transcription commands.
 
-Read [the command recipes](references/commands.md) when using local media tools. They are optional technical guidance, not another participant launch step. The lesson's workflow contains the essential procedure and remains usable if this supporting file cannot be retrieved.
+Reuse working equivalents. A configured HyperFrames transcribe/Whisper/Parakeet route is acceptable after a real speech test. Existing `media-use` guidance can help where available. Do not invoke a reconstruction workflow, require HyperFrames Pro or create a rendering project for this analysis. Keep the lesson's learning scope unchanged.
 
-Do not silently install packages or download an uncached model. If setup is needed, explain the missing capability and the practical alternatives; use existing authorization where it covers that setup. Do not make unrelated production tools a prerequisite. A connected transcription service may be used only within the participant's existing authorization for its cost and data transfer.
+Read [the command recipes](references/commands.md) for source acquisition and extraction. The assistant retrieves these materials and runs the approved setup; participants do not copy a second launch prompt or manually download skill files. A failed dependency retrieval must be reported and resolved, not replaced with invented commands.
+
+Show missing components, destinations and the model download before asking for setup once, unless the participant has already authorized it. Then complete installation and verify actual frame inspection plus known-speech transcription. If installation is declined or blocked, record an explicitly selected limited-evidence route; do not quietly return the whole breakdown to the participant. A connected transcription service may be used only within the participant's existing authorization for its cost and data transfer.
+
+Installing tools cannot add image/video understanding to a text-only host. Check that the assistant can actually open extracted frames or use a video-inspection tool. If the Video Understanding plugin is available, follow its skill: resolve the selected video through its metadata/source-reference route, inspect an overview and relevant detail windows, and request audio only when the active model can perceive it. A local-path call may upload the video, so honor offline constraints. Do not claim that this plugin is installed or included on every participant's account.
 
 ## Obtain and identify the source
 
@@ -32,7 +36,7 @@ Use a separate private folder for each reference and attempt, such as `media/R01
 
 ## Prepare and inspect the evidence
 
-**Speech.** Reuse a supplied transcript if its source and coverage match. Otherwise use available local recognition, such as HyperFrames with Whisper or Parakeet, after checking the engine and model. Preserve the reference's actual language; the lesson's English publication default does not make the reference English. Choose a multilingual model for other or uncertain languages. Record the engine, model, language, covered interval, timing origin and verification status. Keep a translation separate.
+**Speech.** Reuse a supplied transcript if its source and coverage match. Otherwise use the configured recognizer. The bundled helper uses the already downloaded local model and writes timestamped JSON with provenance; it refuses to overwrite an existing transcript. A working HyperFrames/Whisper/Parakeet route is also suitable. Preserve the reference's actual language; the lesson's English publication default does not make the reference English. Choose a multilingual model for other or uncertain languages. Record the engine, model, language, covered interval, timing origin and verification status. Keep a translation separate.
 
 Importing subtitles is useful, but timings may be cue-level or interpolated rather than measured word alignment. Machine transcription is provisional, especially for names, numbers and the opening. Verify consequential wording by listening when possible. If listening is unavailable, mark it unverified and request a correction only when it affects the idea. An empty recognition result is not proof of silence. If the source has no audio stream, record speech and audible delivery as not applicable.
 

@@ -18,9 +18,19 @@ Describe several references together if that is easier: “R01: the result appea
 
 ## Do I need HyperFrames, FFmpeg or a separate skill installation?
 
-No separate installation is required to launch the lesson. Its instructions include the media procedure. When suitable tools are already available, the chat can use a downloader, FFmpeg for audio/frames and a configured speech recognizer. HyperFrames is one optional transcription route.
+Start with the same lesson link. The assistant checks your computer and shows a concrete setup plan if tools are missing. You approve the plan once, and it installs the AVA skill, needed media tools and local speech model, then verifies them. A working setup is reused. HyperFrames is optional; the default transcription route uses local Whisper in an isolated environment.
 
-An instruction file cannot supply missing executables, model files or video access. If a capability is missing, the chat should explain the gap and a practical way to continue with supplied material. Setup can be handled explicitly when useful; it should not silently trigger a large download, paid service or unrelated video-production setup.
+The model's main download is roughly 0.5 GB, with additional software storage. No paid transcription API is needed for the default route. You do not manually download skill files or paste another launch prompt. An OS dialog or a missing package manager may require one specific manual step, which the chat should explain.
+
+## Setup stopped or the chat cannot install tools
+
+Keep the error and continue in the same chat. The assistant should resume the failed step and preserve working components. It should not start by reinstalling everything or ask you to repeat your content decisions.
+
+A browser-only chat cannot install software on your computer. Use a terminal-capable desktop session with image/video inspection, or explicitly choose the limited-evidence route. Installed programs alone do not give a text-only assistant visual understanding.
+
+## The chat asks me to describe every scene
+
+Say “Use the AI-assisted route: check the setup, inspect the video and draft the first breakdown.” The normal route gives source preparation and initial analysis to the assistant. Your part is to review the findings, choose what to adapt and supply examples from your own work. It should ask for a source file or a specific missing detail only when access or evidence really prevents inspection.
 
 ## The transcript or timeline looks wrong
 

@@ -47,7 +47,7 @@ Before publication, verify the public file is readable in full, the marker match
 
 A workflow must carry the full instructions needed to run its lesson. Keep its version explicit. Do not make it depend on private author files, previous chat memory or a tool that the target environment does not provide.
 
-Optional technical skills may provide command recipes, as in Lesson 4's reference-video analysis. Keep the essential procedure and fallback inside the complete workflow. The assistant reads supporting material when useful; participants do not need a second launch prompt or a manual skill download. Distinguish installed instructions, executable tools and model files. Report which media was actually inspected rather than treating successful extraction as a completed analysis.
+Technical skills may provide installation guidance and command recipes, as in Lesson 4's reference-video analysis. Keep the essential procedure, setup decision, authorization handling and fallback inside the complete workflow. The assistant handles approved installation and file transfer; participants do not need a second launch prompt or a manual skill download. Distinguish installed instructions, executable tools, model files and host visual-inspection capabilities. Verify setup with actual media and known speech. Report what was inspected rather than treating extraction or package installation as a completed analysis.
 
 For an interview, preserve one question at a time, the ability to answer in the participant's own words, progress recovery and review of the final draft. Accept an actual answer before advancing. Generated documents should use the same confirmed information.
 

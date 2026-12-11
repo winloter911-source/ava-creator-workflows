@@ -1,5 +1,5 @@
 {
-  "release": "1.4.0",
+  "release": "1.5.0",
   "files": [
     {
       "path": ".gitattributes",
@@ -13,18 +13,18 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "c28abd11b39e84661d0db9e9729e3dc945e1c7cbb1e2bd1cd17d659b6045da50",
-      "bytes": 4374
+      "sha256": "fe96b0822f4ee8233337e913426ad742e41c3f80eb54e2b16b19585e567ea2f8",
+      "bytes": 5102
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "7850493b012c8e87a069bc41d8590cf16a2ebaa7fc85167f6d71dcfba0335ed8",
-      "bytes": 7946
+      "sha256": "04624f1279172c916820d8090b9fa24e38125e7bf56152b572825cc8e09b1d61",
+      "bytes": 8884
     },
     {
       "path": "README.md",
-      "sha256": "d9cf7adb8894aec5b9b9961e4340c2e002268f83fb6f473170f48be0e56ca641",
-      "bytes": 4613
+      "sha256": "e67d2c8e3823e578ae23bf610ffc02df07a1fe91fe8c9cccedd7baaf06edd9f1",
+      "bytes": 4741
     },
     {
       "path": "VERSION",
@@ -33,13 +33,13 @@
     },
     {
       "path": "docs/compatibility.md",
-      "sha256": "1a9d3705bef15ff9c3e225ba1650d5d4256a794824545b027dd92582ee2c2f8f",
-      "bytes": 11931
+      "sha256": "e6ffc02a7b707ba9eda4be4dd69a120e81ac825cada8eb3390eecd85fa1255e9",
+      "bytes": 14569
     },
     {
       "path": "docs/maintaining-lessons.md",
-      "sha256": "a63839b4c0dd48220025197ba8dd2b27936a583948cff91d706b5861d085b2fc",
-      "bytes": 6385
+      "sha256": "04cd0f62359dd8866818384f7337d20695846edfe4d25fdd970db31641f72d45",
+      "bytes": 6535
     },
     {
       "path": "lessons/01-content-goal/downloads/lesson-guide.pdf",
@@ -193,13 +193,13 @@
     },
     {
       "path": "lessons/04-reference-analysis/README.md",
-      "sha256": "4d66b9a5608ad927c711550f708fcd950c488d9b32fbc5e42b12dd14e0cc8b42",
-      "bytes": 2589
+      "sha256": "6a05c52e86ddfc0ad8397f2c0ba4878c00f7f0f4b150c75765aea1c204d3847e",
+      "bytes": 2873
     },
     {
       "path": "lessons/04-reference-analysis/lesson.md",
-      "sha256": "70c0514906cc78dc02edc742ce25f1828c8015b8ba67392bae606fe3cc592651",
-      "bytes": 8562
+      "sha256": "45da23a24b837016e5d17e999b5cf2c03fafe0c50609ea7a1a21fbc246494895",
+      "bytes": 9518
     },
     {
       "path": "lessons/04-reference-analysis/start.en.txt",
@@ -213,13 +213,13 @@
     },
     {
       "path": "lessons/04-reference-analysis/troubleshooting.md",
-      "sha256": "deaaa0fb96c361eb31c74410adfa9242896d8586f41ede9093efb0b11f166841",
-      "bytes": 4299
+      "sha256": "9f2f6eb15cf0151da12158de4a585c4afe95b9fd0c47524b14df58ab288c13a2",
+      "bytes": 5337
     },
     {
       "path": "lessons/04-reference-analysis/workflow.en.txt",
-      "sha256": "22962899d079f5701e5f17029cf0eca300e438803d565d796ac3aef576b40099",
-      "bytes": 45587
+      "sha256": "18f85fa1269d631c107a3b19a7fcfc4adaa7915c848eb4e0748dd0394933b608",
+      "bytes": 52334
     },
     {
       "path": "lessons/05-scripts/README.md",
@@ -248,18 +248,33 @@
     },
     {
       "path": "lessons/README.md",
-      "sha256": "ca8ec6cb6de263e7c78420ac30801fb9e35e2e26d838a836cef1396404b3ee28",
-      "bytes": 4114
+      "sha256": "dce3d580477027160c158d2bd4f504f0cbc37280af5bd4b81aeb05badf1d04cf",
+      "bytes": 4218
     },
     {
       "path": "skills/ava-reference-video-analysis/SKILL.md",
-      "sha256": "b798a6732582c38789030032dbfd40e257acc5a8eb32ec0fd3589ee17792aca8",
-      "bytes": 7611
+      "sha256": "2f98c983148cd14d28b569e59070d4ecea5033e45ea1fa968de974df7e093fd3",
+      "bytes": 9106
     },
     {
       "path": "skills/ava-reference-video-analysis/references/commands.md",
-      "sha256": "c345e0f43b82d19547bd5b498694b912d00f8211906c142445a6b907f816780c",
-      "bytes": 7310
+      "sha256": "6f33662871927ad35a9456be563b7ab6e9a0654a9d335d62c2dc3074c529f35e",
+      "bytes": 8465
+    },
+    {
+      "path": "skills/ava-reference-video-analysis/references/setup.md",
+      "sha256": "2b87557e079144782525105c7a41979665050f96d87bd53a1044366a16bbc2b7",
+      "bytes": 10005
+    },
+    {
+      "path": "skills/ava-reference-video-analysis/requirements.txt",
+      "sha256": "405f4aa846609e237075b97ad054a8cc5f9827056039ce12e2aa6f7305c8b9d1",
+      "bytes": 117
+    },
+    {
+      "path": "skills/ava-reference-video-analysis/scripts/ava_media.py",
+      "sha256": "4ec5920e1840761378e967c6c6a16970f2a164fb77172ad3ad95026506c5dbe8",
+      "bytes": 9914
     },
     {
       "path": "templates/lesson-template.md",
