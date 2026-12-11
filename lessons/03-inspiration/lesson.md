@@ -8,6 +8,16 @@ In Lesson 2, you chose who you want to reach and mapped the things they need hel
 
 **Your result:** a saved Reference Collection, with links, reasons for each choice and a complete list to take into Lesson 4.
 
+**Time:** Plan for **60–90 minutes of active work** on your first collection. Here is a practical way to split it up:
+
+- **5 min — Review your direction:** read the lesson and check your audience tasks.
+- **15–20 min — Choose creators:** build a relevant starting list.
+- **10–15 min — Set up Inspiration:** add creators and prepare the videos you will browse.
+- **20–35 min — Watch and save:** review promising Reels, save useful ones and add a reason.
+- **10–15 min — Export and review:** send the CSV, confirm your collection and save the results.
+
+This is a planning estimate. Allow extra waiting time for fresh data collection, AI replies and file generation. Existing creators and collected videos can shorten the work; a wider search can take longer. You can split the lesson across sessions and resume from your saved progress.
+
 ## 1. Know what you are looking for
 
 Meet Alex, our fictional web designer. Alex wants suitable inquiries from owners of small cleaning businesses preparing their first website.

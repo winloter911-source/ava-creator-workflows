@@ -27,6 +27,12 @@ Keep the examples specific and the promises tied to the exercise. A chosen goal,
 
 Use the [lesson outline](../templates/lesson-template.md) as a starting point. The exact length and section count can vary with the task.
 
+## Show the time commitment
+
+Place a **Time** block near the result in every lesson. Give a practical total range and a short stage-by-stage breakdown that adds up to it. Name the relevant scope and starting inputs, such as an existing collection of six references.
+
+Separate active work from waiting for data collection, rendering, AI replies or file generation. Mark unmeasured timings as planning estimates; one participant's elapsed chat time is not a typical duration. Explain when existing work saves time, when a larger scope adds time and how to pause and resume. Keep the native Skool lesson and teaching page consistent. Do not reduce the agreed work just to fit the estimate.
+
 ## Maintain the workflow and outputs
 
 A workflow must carry the full instructions needed to run its lesson. Keep its version explicit. Do not make it depend on private author files, previous chat memory or a tool that the target environment does not provide.

@@ -8,6 +8,16 @@ This lesson turns those questions into a practical brief. You will take the refe
 
 **Your result:** an Idea Blueprint with reference breakdowns, adapted video ideas and a clear starting point for scriptwriting.
 
+**Time:** Plan for **60–90 minutes of active work** for a collection of around six references, with viewing notes or source material ready.
+
+- **5 min — Check your collection:** confirm the references, audience tasks and direction.
+- **20–30 min — Study the references:** identify the useful elements and what the sources actually show.
+- **15–25 min — Make the ideas yours:** choose your own examples and decide what to keep, change or simplify.
+- **15–20 min — Shape your next videos:** build practical idea briefs and an order for scriptwriting.
+- **5–10 min — Review your Blueprint:** confirm the set and save your results.
+
+This is a planning estimate for the first pilot. Allow extra time to obtain missing source material or create a demonstration, plus waiting for AI replies and file generation. A larger collection can take longer. Keep the full agreed scope and split the work across sessions when needed.
+
 ## 1. Find the useful part
 
 A reference can help with the topic, the opening, the explanation or the way something is shown. Be specific about which one you want to learn from.

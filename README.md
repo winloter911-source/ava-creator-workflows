@@ -73,7 +73,7 @@ The main materials are in English. You can ask the facilitator to use another la
 
 This release targets Codex desktop. See [compatibility and validation](docs/compatibility.md) before using another app. A link to a workflow does not install native question cards in an app that lacks them.
 
-Release 1.2.0. [Change history](CHANGELOG.md).
+Release 1.2.1. [Change history](CHANGELOG.md).
 
 ## Continue with Lesson 2
 

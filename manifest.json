@@ -1,5 +1,5 @@
 {
-  "release": "1.2.0",
+  "release": "1.2.1",
   "files": [
     {
       "path": ".gitattributes",
@@ -13,22 +13,22 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "3af22ad73f0c8b87561a451fe81272beb4d10d8bb3ef1b6082ec7ce4e3842a9f",
-      "bytes": 2858
+      "sha256": "191ac91a59789cf31bb9652b8aa81d1643d2adbec334baffae618823670ad1e9",
+      "bytes": 3515
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "c3bc5fa5794479f0287358f3e9e7c55dc89fb3566baac881e19bfc54671c9b9f",
-      "bytes": 5829
+      "sha256": "780d88be01fd3ea50ef5d2fb063439d74cab7b8b5c45d3886bea93c12d84f489",
+      "bytes": 6289
     },
     {
       "path": "README.md",
-      "sha256": "c322c39b867c57d16f1b09d300165960c54388a4531fee7e7c7fba8235b4aff7",
+      "sha256": "3192c4c67724b333da2c349189c1dfb326fe14958f3a59558573cca2ddcac506",
       "bytes": 6788
     },
     {
       "path": "VERSION",
-      "sha256": "1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d",
+      "sha256": "6cf4e084b47f33c9b02ef79279d157833868f8f70514169a768be353ee328fea",
       "bytes": 6
     },
     {
@@ -38,8 +38,8 @@
     },
     {
       "path": "docs/maintaining-lessons.md",
-      "sha256": "f4be3667f31c4cca28fb84bf96e4a330064b35345cc8b160c8b3ea92197cf73c",
-      "bytes": 3605
+      "sha256": "c2319228a6a73858204413e62b8614952ee054f679490113289642f901dc1006",
+      "bytes": 4293
     },
     {
       "path": "lessons/01-content-goal/downloads/lesson-guide.pdf",
@@ -158,8 +158,8 @@
     },
     {
       "path": "lessons/03-inspiration/lesson.md",
-      "sha256": "f3095c21c147c96151620434e5a297b0aeeb50b1d142217471eb3d54d70878a0",
-      "bytes": 6557
+      "sha256": "5873e0265e046fe6b8a4f50f1cd831f74ea80a8a8b8bbb0241da956955595376",
+      "bytes": 7414
     },
     {
       "path": "lessons/03-inspiration/start.en.txt",
@@ -188,8 +188,8 @@
     },
     {
       "path": "lessons/04-reference-analysis/lesson.md",
-      "sha256": "3120fb5cbc5e881d1cdba7b03e32bfab6a6062910e32595c3bd7828efca26ff3",
-      "bytes": 5885
+      "sha256": "7ffdb5e2bea0e1ffed6253d9d0a2e7cb20541265870b6d0995b1937b5f0778ea",
+      "bytes": 6823
     },
     {
       "path": "lessons/04-reference-analysis/start.en.txt",
@@ -243,8 +243,8 @@
     },
     {
       "path": "templates/lesson-template.md",
-      "sha256": "05f6a1a77c02f55b290c8114370bb4e1543abcd856de44ace2d9d3ee23320cce",
-      "bytes": 1704
+      "sha256": "dd092f4fef7e4b6ab455dc5d473f9a0c6cd13d0c3c975d0bf37e7b8917d6ab2f",
+      "bytes": 2177
     }
   ]
 }

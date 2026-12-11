@@ -8,6 +8,10 @@ Standing style: Alex Hormozi, following Roman's selected Mozi Money Minute refer
 
 Start with a situation the participant recognizes. Explain which decision or task the lesson helps with and show the result they will keep. Use only supplied personal experience or an explicitly fictional example.
 
+## Time and practical timeline
+
+Place this near the promised result. Include **Time: [total range] of active work**, the scope and starting conditions, then 3–5 brief work stages with durations that add up to the total. Separate waiting for services or file creation. Label a planning estimate honestly and explain that the participant can pause and resume. Use the same block in the native Skool version; never shorten the agreed reference or idea list to fit a clock.
+
 ## Explain the decision
 
 Connect the starting problem to the decision the participant needs to make. Explain relevant choices in familiar language and show how the current situation affects them.
