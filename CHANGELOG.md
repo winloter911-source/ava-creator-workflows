@@ -1,5 +1,13 @@
 # Change history
 
+## 1.4.0 — 2026-12-10
+
+- Extend Lesson 4 to workflow `ava.lesson-04.en/0.2.0` with explicit source acquisition, media probing, transcription, frame/video/audio inspection and an evidence-linked beat timeline.
+- Add the original reusable `ava-reference-video-analysis` skill and optional local command recipes. Keep the essential procedure in the complete workflow and preserve the one-line GitHub launch.
+- Check actual tool and model availability, isolate artifacts by reference, preserve source timestamps and language, and distinguish preparation from inspection. Missing media, recognition errors and access failures remain visible without dropping references.
+- Update the teaching page, help, timing explanation, cumulative context instructions and maintenance notes. Preserve the tested question-card block and original four-file outcome.
+- Keep first participant testing pending. Technical checks are documented separately and do not establish universal Instagram access or a completed Lesson 4 run.
+
 ## 1.3.0 — 2026-12-10
 
 - Make a single GitHub-link command the primary launch for every executable lesson; remove mandatory workflow downloads and attachments from active launch instructions.

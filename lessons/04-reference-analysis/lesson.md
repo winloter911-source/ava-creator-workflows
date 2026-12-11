@@ -16,7 +16,7 @@ This lesson turns those questions into a practical brief. You will take the refe
 - **15–20 min — Shape your next videos:** build practical idea briefs and an order for scriptwriting.
 - **5–10 min — Review your Blueprint:** confirm the set and save your results.
 
-This is a planning estimate for the first pilot. Allow extra time to obtain missing source material or create a demonstration, plus waiting for AI replies and file generation. A larger collection can take longer. Keep the full agreed scope and split the work across sessions when needed.
+This is a planning estimate for the first pilot. Allow extra active time to obtain missing source material or create a demonstration. Downloading, tool or model setup, transcription, AI replies and file generation can add waiting time. A larger collection can take longer. Keep the full agreed scope and split the work across sessions when needed.
 
 ## 1. Find the useful part
 
@@ -34,7 +34,19 @@ The workflow uses eight lenses: **topic and promise, shooting and light, deliver
 
 You won't answer eight repetitive questions for every video. The chat fills in what the source supports, uses your existing notes and asks about details that would change your idea.
 
-A link may not give the chat access to the video itself. If it cannot inspect an important part, it will ask for the smallest useful input: the video, a transcript, screenshots or your viewing notes. Unknown details stay visible. A caption alone cannot establish the spoken opening or editing rhythm.
+The chat first checks what it can do with your references. When suitable tools are available, it handles the preparation:
+
+- **Get the source.** Use the video you supplied or try to retrieve the exact public reference.
+- **Separate what you hear and see.** Prepare a transcript and useful frames, then inspect the opening, explanation, demonstration and ending.
+- **Put the pieces together.** Show a short timeline of what happens, what is said and what each part contributes.
+
+You focus on the decisions: what is useful for your audience, what you can show from your work and how your version should differ.
+
+For Alex's fictional example, “show the finished form first” becomes a specific choice. The viewer sees the result, hears what problem it solves, then watches Alex explain the fields. Alex can adapt that sequence without recreating the reference's effects.
+
+Access and tools vary. If the chat cannot retrieve or inspect an important part, it asks for the smallest useful input: the video, a transcript, screenshots or your viewing notes. It explains any missing tool before proposing setup. You do not need to install a video-production project to begin the lesson.
+
+The breakdown makes its limits clear. A caption cannot establish the spoken opening. Sampled frames cannot establish every movement or sound. Automatic transcripts can get names and numbers wrong. The chat checks important details when it can and keeps uncertainty visible when it cannot.
 
 Start with one example to learn the method, then apply it to the rest. All references you selected in Lesson 3 stay in scope unless you change that decision. Two videos can share a visual format and still teach different things.
 
@@ -83,7 +95,7 @@ The five steps are **Your Collection → Understand the References → Make the 
 
 The workflow reuses your goal, priorities, audience task map, selected references and viewing notes. Publication-facing ideas default to English. You can discuss the work in your preferred language and dictate normal messages if your app supports it.
 
-If the chat needs source material, provide the specific input it asks for. You can describe several videos in one message by their reference IDs. Keep your existing notes; you don't need to repeat completed work.
+The media-analysis instructions load as part of the workflow; you do not need a second prompt or a manual skill download. If the chat still needs source material, provide the specific input it asks for. You can describe several videos in one message by their reference IDs. Keep your existing notes; you don't need to repeat completed work.
 
 ## 6. Check your next step
 

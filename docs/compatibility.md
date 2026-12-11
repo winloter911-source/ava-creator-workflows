@@ -54,6 +54,18 @@ ChatGPT and Claude can use written instructions and participant context, but thi
 
 Keep the confirmed text or JSON passport when moving to another app or a new chat. Provide it explicitly as input rather than relying on automatic transfer of earlier conversations.
 
+## Lesson 4 media analysis — release 1.4.0
+
+Workflow `ava.lesson-04.en/0.2.0` adds an explicit media procedure and the original `ava-reference-video-analysis` skill 0.1.0. The complete workflow remains self-contained for facilitation, scope, essential media handling, confirmation and deliverables. The optional skill and recipes are read by the assistant; participants keep the same one-line launch.
+
+The media route checks actual acquisition, probing, viewing, listening and transcription capabilities. It can use an installed downloader, FFmpeg/ffprobe and configured local recognition, including HyperFrames. These are conditional capabilities, not a claim that all participants have them. It preserves reference IDs, source language, timing, provenance, per-reference artifacts and partial inspection limits. All selected references remain in scope. The question-card block is byte-identical to 0.1.1.
+
+Technical checks used FFmpeg/ffprobe 7.0 and installed HyperFrames 0.7.109. A synthetic six-second video verified video/audio probing, 16 kHz mono PCM extraction, selected-frame timestamps at 0/2/4 seconds and detection of a separate video without audio. Two supplied fictional SRT files were imported into separate reference directories; the first transcript and original video remained unchanged. These checks validate the preparation recipes and isolation, not understanding of a real reference or recognition accuracy.
+
+The installed HyperFrames CLI was present, but its conventional cached Whisper runtime/model and Parakeet environment were not found. No engine or model was installed for these checks. Speech recognition, real Instagram acquisition, access-failure handling during a participant run, final PDF generation and the full revised lesson still require execution checks. Installed yt-dlp 2026.11.23 help was checked; that does not demonstrate access to any particular Instagram post.
+
+The skill passed its structural validator. Workflow and packaging checks cover the unchanged card sequence, complete-read markers, supporting links and private-data boundaries. No new completed participant run is claimed.
+
 ## Desktop references
 
 - [Official desktop quickstart](https://learn.chatgpt.com/docs/quickstart)

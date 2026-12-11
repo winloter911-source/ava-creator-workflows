@@ -12,9 +12,21 @@ Use your own final Lesson 3 `content-context.txt` or `content-context.json`. The
 
 ## A video cannot be opened
 
-Keep the reference ID and link. The chat should say what it can access and ask only for the source material needed for the analysis: the video, transcript, screenshots or your viewing notes. Attach files in normal chat. A caption is separate from the spoken script and visual sequence.
+Keep the reference ID and link. The chat first checks usable source tools and tries the supplied public reference when supported. It should then state the actual obstacle, such as a login requirement, inaccessible post or unavailable downloader, and ask only for the material needed: the video, transcript, screenshots or your viewing notes. Attach files in normal chat. A caption is separate from the spoken script and visual sequence.
 
 Describe several references together if that is easier: “R01: the result appears first; R02: …”. Existing notes remain useful. An unavailable technique or exact phrase can stay unknown.
+
+## Do I need HyperFrames, FFmpeg or a separate skill installation?
+
+No separate installation is required to launch the lesson. Its instructions include the media procedure. When suitable tools are already available, the chat can use a downloader, FFmpeg for audio/frames and a configured speech recognizer. HyperFrames is one optional transcription route.
+
+An instruction file cannot supply missing executables, model files or video access. If a capability is missing, the chat should explain the gap and a practical way to continue with supplied material. Setup can be handled explicitly when useful; it should not silently trigger a large download, paid service or unrelated video-production setup.
+
+## The transcript or timeline looks wrong
+
+Point to the reference ID and the affected moment. The chat should check the source and correct the transcript, timing or interpretation. Automatic recognition may mishear an opening, name or number; imported subtitle word timings may be approximate. Translations should remain separate from the original language.
+
+The breakdown should state whether it used video, audio, sampled frames, a transcript or your report. If the chat only inspected images, it should not claim to have heard the music or watched every transition. If it prepared files but never inspected them, the analysis is still unfinished.
 
 ## The chat drops references
 

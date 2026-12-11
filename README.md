@@ -65,4 +65,4 @@ The main materials are in English. Ask to use another conversation language if y
 
 Use the [maintenance guide](docs/maintaining-lessons.md) and [lesson template](templates/lesson-template.md). Every new executable lesson uses the same one-line link launch and stores all facilitation rules in its complete workflow.
 
-Release 1.3.0. [Change history](CHANGELOG.md).
+Release 1.4.0. [Change history](CHANGELOG.md).
