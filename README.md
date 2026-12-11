@@ -1,98 +1,68 @@
 # AVA Creator Workflows
 
-Practical lessons for turning content ideas into a repeatable process. Start by deciding what your content should achieve.
+Practical lessons for turning content ideas into a repeatable process. Start with your goal, then carry your confirmed context into each next step.
 
-The [course map](lessons/README.md) shows the full sequence. Lessons 1–3 include written lessons and downloadable workflows. Lesson 4 is ready for its first participant test. Lessons 5–9 describe the planned steps.
+## Run a lesson
 
-## Start with Lesson 1
+Open Codex desktop. Copy the single line for your lesson, paste it into the chat and send it. The chat reads the full instructions directly from this public repository and starts the guided lesson. No workflow download, attachment, cloning or installation is required.
 
-**Define Your Content Goal** helps you choose a main goal, supporting priorities and a useful next action for your viewer. You finish with a Content Passport that you can reuse in later lessons.
+Start Lesson 1 in a new chat. For later lessons, you can continue in the same chat with your confirmed passport. In a new chat, provide only your own previous context when asked: paste it, attach your personal TXT or JSON, or give its exact path. Your private answers and output files stay outside this repository.
 
-- [Read the lesson](lessons/01-content-goal/lesson.md)
-- [Download the English workflow](lessons/01-content-goal/workflow.en.txt)
-- [Open the printable lesson guide](lessons/01-content-goal/downloads/lesson-guide.pdf)
-- [See a fictional completed passport](lessons/01-content-goal/examples/content-passport.pdf)
-- [Get help](lessons/01-content-goal/troubleshooting.md)
-
-Allow roughly 10-15 minutes for the conversation, plus time for file generation. The number of questions depends on your answers.
-
-## Run the lesson
-
-1. Download `workflow.en.txt`. On its GitHub file page, use **Download raw file**. You do not need to clone the repository or run commands.
-2. Open a new chat in **Codex desktop** and attach that file. Use a new chat so this run starts with your own fresh answers.
-3. Paste the following message:
+### Lesson 1 — Define Your Content Goal
 
 ```text
-Read the entire attached workflow.en.txt and run AVA Lesson 1 with me as a new participant.
-
-Use only my answers from this run. Ask one question at a time using real Codex question cards. After sending an asynchronous card, keep the turn open and wait for my actual answer; do not immediately send a final response. Accept both card selections and ordinary chat messages, including dictated text.
-
-After I confirm my passport, create all four deliverables described in the workflow. Start the lesson now.
+Read the full workflow and run AVA Lesson 1 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/01-content-goal/workflow.en.txt
 ```
 
-Choose an option or reply in your own words. You can dictate a normal chat message if dictation is available in your app. You do not need to move your answers into another form.
+[Read the lesson](lessons/01-content-goal/lesson.md) · [Get help](lessons/01-content-goal/troubleshooting.md)
 
-You need access to Codex desktop with question-card and file-creation tools. AVA Studio, ElevenLabs and social account connections are not needed for this lesson. For current installation and account access, use the [official desktop setup guide](https://learn.chatgpt.com/docs/quickstart).
-
-## Start from a link
-
-If your Codex chat can read web links, you can start with this message instead of attaching the file:
+### Lesson 2 — Understand Your Audience
 
 ```text
-Read the entire AVA Lesson 1 workflow at:
-https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/01-content-goal/workflow.en.txt
-
-Run the lesson with me as a new participant. Use only my answers from this run. Ask one question at a time using real Codex question cards. After sending an asynchronous card, keep the turn open and wait for my actual answer. Accept card selections and ordinary messages, including dictated text.
-
-After I confirm my passport, create all four deliverables described in the workflow. If you cannot read the complete file, ask me to download and attach workflow.en.txt before starting. Start the lesson now.
+Read the full workflow and run AVA Lesson 2 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/02-audience/workflow.en.txt
 ```
 
-The same message is available in [start-from-link.en.txt](lessons/01-content-goal/start-from-link.en.txt). If link access is unavailable, use the attachment steps above. For the tested Russian source, use the [Russian launch message](lessons/01-content-goal/start-from-link.ru.txt).
+[Read the lesson](lessons/02-audience/lesson.md) · [Get help](lessons/02-audience/troubleshooting.md)
 
-## What you keep
+### Lesson 3 — Find References in Inspiration
 
-| File | Use it for |
-| --- | --- |
-| `content-passport.pdf` | Review your direction and next steps |
-| `content-context.txt` | Give the next lesson your confirmed context |
-| `content-context.json` | Keep a structured copy of the same decisions |
-| `community-card.txt` | Review and share a short result in the community |
+```text
+Read the full workflow and run AVA Lesson 3 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/03-inspiration/workflow.en.txt
+```
 
-Keep your personal files on your computer or in your own chats. Share the short community card when you want feedback; the workflow never posts it for you.
+[Read the lesson](lessons/03-inspiration/lesson.md) · [Get help](lessons/03-inspiration/troubleshooting.md)
 
-## Helpful commands
+### Lesson 4 — Analyze and Adapt Ideas
 
-- **Back** or **Change my answer** revisits a decision.
-- **Pause** saves where you stopped.
-- **Continue the lesson** resumes the current question.
-- **The card disappeared** asks for the current unanswered card again.
+```text
+Read the full workflow and run AVA Lesson 4 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/04-reference-analysis/workflow.en.txt
+```
 
-## Languages and compatibility
+[Read the lesson](lessons/04-reference-analysis/lesson.md) · [Get help](lessons/04-reference-analysis/troubleshooting.md)
 
-The main materials are in English. You can ask the facilitator to use another language. The [Russian workflow](lessons/01-content-goal/workflow.ru.txt) is the tested source version.
+Lesson 4 is prepared for its first participant test. Lessons 5–9 are planned; their launch lines will be added when their complete workflows are ready. The [course map](lessons/README.md) describes the full path. An available file is not a claim that a full live run has been completed; see [validation notes](docs/compatibility.md).
 
-This release targets Codex desktop. See [compatibility and validation](docs/compatibility.md) before using another app. A link to a workflow does not install native question cards in an app that lacks them.
+## Work through the questions
 
-Release 1.2.1. [Change history](CHANGELOG.md).
+Choose an option, type an ordinary message or dictate one if your app supports it. The workflow asks one question at a time and waits for your real answer. Say **Change my answer**, **Pause**, **Continue the lesson** or **The card disappeared** when needed.
 
-## Continue with Lesson 2
+Each lesson states its time estimate and the result you will keep. Review the draft before confirming it. The workflow then creates the lesson PDF, cumulative `content-context.txt`, `content-context.json` and `community-card.txt`. Keep the personal context for your next lesson. Review and share the short community card yourself when you want feedback; the workflow never posts it for you.
 
-**[Understand Your Audience](lessons/02-audience/lesson.md)** uses your own Lesson 1 passport to choose one priority audience, explore what matters to them and define criteria for useful references. You keep an Audience Passport and updated context for Lesson 3.
+## Link access and compatibility
 
-Attach the [Lesson 2 workflow](lessons/02-audience/workflow.en.txt) and your own `content-context.txt` or `content-context.json`, then use its [launch message](lessons/02-audience/start.en.txt). Two Russian runs are complete; the current workflow adds small refinements from the second review. See [validation notes](docs/compatibility.md) for what was tested and what remains.
+Use a chat with web-link access and the question-card and file tools described in [compatibility notes](docs/compatibility.md). The assistant must read the entire workflow, including its final end marker. A search preview or GitHub file title is insufficient. If the full file is inaccessible, the assistant reports that limitation and asks you to use a chat with access to the public link; it does not invent the lesson.
 
-## Continue with Lesson 3
+The main materials are in English. Ask to use another conversation language if you prefer. A workflow link cannot add missing interface features or access to private accounts. The original tested [Russian Lesson 1 source](lessons/01-content-goal/workflow.ru.txt) remains available for reference.
 
-**[Find References in Inspiration](lessons/03-inspiration/lesson.md)** connects your audience passport to a real saved collection. Learn what to look for, save useful videos with the heart and return the actual Saved references CSV. All selected references continue into Lesson 4 unless you choose otherwise.
+## Examples and reference materials
 
-Attach the [workflow](lessons/03-inspiration/workflow.en.txt) and your own Lesson 2 context in a new chat, then use the [launch message](lessons/03-inspiration/start.en.txt). Version 0.2.0 incorporates a completed Russian run's feedback. Its refinements have document checks; see [validation notes](docs/compatibility.md).
-
-## Test Lesson 4
-
-**[Analyze and Adapt Ideas](lessons/04-reference-analysis/lesson.md)** uses your Lesson 3 collection to develop ideas from your own examples. It separates source observations from hypotheses and produces an Idea Blueprint for scriptwriting.
-
-Attach the [pilot workflow](lessons/04-reference-analysis/workflow.en.txt) and your own Lesson 3 context, then use its [launch message](lessons/04-reference-analysis/start.en.txt). This is the first participant pilot, version 0.1.0; no completed live run is claimed.
+- [Lesson 1 printable guide](lessons/01-content-goal/downloads/lesson-guide.pdf)
+- [Fictional Content Passport](lessons/01-content-goal/examples/content-passport.pdf)
+- [Fictional Audience Passport](lessons/02-audience/examples/audience-passport.pdf)
+- [Lesson 3 reference checklist](lessons/03-inspiration/downloads/reference-checklist.pdf)
 
 ## Maintaining the materials
 
-Use the [lesson maintenance guide](docs/maintaining-lessons.md) when adding or updating a lesson. Each lesson has its own numbered folder, with the instructions, workflow and examples kept together.
+Use the [maintenance guide](docs/maintaining-lessons.md) and [lesson template](templates/lesson-template.md). Every new executable lesson uses the same one-line link launch and stores all facilitation rules in its complete workflow.
+
+Release 1.3.0. [Change history](CHANGELOG.md).

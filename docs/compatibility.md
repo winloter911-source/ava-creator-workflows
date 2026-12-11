@@ -61,3 +61,9 @@ Keep the confirmed text or JSON passport when moving to another app or a new cha
 - [Prompting and dictation](https://learn.chatgpt.com/docs/prompting)
 
 The native question-card waiting behavior is based on the tested session and its available tools, not on a promise that an app defect has been fixed by this repository.
+
+## Link launch — release 1.3.0
+
+The primary launch route now sends one short command pointing directly to the complete public workflow. Versions 1.0.1 (Lesson 1), 0.2.2 (Lesson 2), 0.2.1 (Lesson 3) and 0.1.1 (Lesson 4) add a complete-read gate and end marker. The existing core question-card blocks and lesson outcomes are preserved. Available confirmed context from the same conversation can be reused; a new chat still needs the participant's personal input.
+
+Checks cover one-line launch targets, complete file retrieval, end markers, removal of mandatory workflow-download steps from active launch copy and preservation of the prior question-card blocks. These are retrieval and document checks, not a fresh live participant run or a guarantee of link access in every client. If the current session cannot read either the raw file or GitHub page in full, the assistant must report the limitation before facilitating. No full live link-launch test is claimed in this release.

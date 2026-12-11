@@ -1,5 +1,13 @@
 # Change history
 
+## 1.3.0 — 2026-12-10
+
+- Make a single GitHub-link command the primary launch for every executable lesson; remove mandatory workflow downloads and attachments from active launch instructions.
+- Put complete-read checks, end markers and same-chat personal-context handling inside the workflows while preserving the existing question-card blocks and outcomes.
+- Update lesson pages, help, launch files, course map, printable Lesson 1 guide and maintenance templates. Planned lessons inherit the same launch contract.
+- Keep personal passports and exports separate from public workflow instructions. No new completed participant run is claimed.
+
+
 ## 1.2.1 — Lesson time planning — 10 December 2026
 
 - Added total active-work estimates and five-stage timelines near the results of Lessons 3 and 4. Waiting time and starting conditions are stated separately; estimates are not presented as measured averages.

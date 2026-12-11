@@ -7,3 +7,5 @@ Bring your finished videos and chosen viewer action. Check that the profile and 
 You will keep links to published videos and a publication log. The lesson is complete when the videos are actually published and a viewer can follow the intended next step.
 
 [Back to the course map](../README.md).
+
+When this lesson is ready, it will launch with one short command linking to its complete GitHub workflow. Participants will not need to download or attach the workflow.

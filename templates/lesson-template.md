@@ -22,7 +22,7 @@ Use one concrete example to show the reasoning. Distinguish what is known, what 
 
 ## Start the exercise
 
-Give the actual materials and launch instructions. Explain what the participant will do, how to answer in their own words and how to change an answer or continue after a pause where relevant.
+Give one copyable line: “Read the full workflow and run AVA Lesson [number] with me: [direct public workflow URL]”. The linked file must already exist and contain the entire facilitation workflow, input rules, question-card behavior, recovery, confirmation and output instructions, plus a completeness end marker. Do not ask participants to download or attach the workflow or copy another prompt. Explain only the practical inputs they personally need to supply, how to answer and how to pause or resume. Use the same launch line in Skool, README, start.en.txt and relevant visuals or guides.
 
 ## Keep and use the result
 

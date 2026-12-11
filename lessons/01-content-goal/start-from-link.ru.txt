@@ -1,6 +1,1 @@
-Прочитай целиком workflow первого урока AVA по ссылке:
-https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/01-content-goal/workflow.ru.txt
-
-Проведи урок со мной как с новым участником. Используй только мои ответы в этом прохождении. Задавай по одному вопросу через настоящие карточки Codex. После отправки асинхронной карточки жди моего ответа в открытом ходе. Принимай и выбор варианта, и обычные сообщения, включая надиктованный текст.
-
-После моего подтверждения паспорта создай все четыре итоговых файла из workflow. Если не можешь прочитать файл целиком, попроси меня скачать и прикрепить workflow.ru.txt перед началом. Начинай урок.
+Прочитай полный workflow и проведи со мной урок 1 AVA на русском: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/01-content-goal/workflow.en.txt

@@ -6,8 +6,8 @@ Work from your intended result toward your first published videos. Each lesson p
 | --- | --- | --- | --- |
 | [1 Define Your Content Goal](01-content-goal/lesson.md) | Main goal, priorities and the viewer's next action | Content Passport | Materials available; see validation notes below |
 | [2 Understand Your Audience](02-audience/lesson.md) | Who you want to reach and what makes your content relevant to them | Audience Passport and reference criteria | Two Russian runs completed; latest small refinements need a focused check |
-| [3 Find References in Inspiration](03-inspiration/lesson.md) | Creators and videos relevant to your audience | Saved reference collection and complete analysis list | Russian 0.1.0 run completed; revised 0.2.0 materials checked |
-| [4 Analyze and Adapt Ideas](04-reference-analysis/lesson.md) | What to learn from a reference and how to use your own experience | Idea Blueprint for scriptwriting | Pilot 0.1.0 ready for first participant test |
+| [3 Find References in Inspiration](03-inspiration/lesson.md) | Creators and videos relevant to your audience | Saved reference collection and complete analysis list | Russian 0.1.0 run completed; link-launch revision 0.2.1 checked |
+| [4 Analyze and Adapt Ideas](04-reference-analysis/lesson.md) | What to learn from a reference and how to use your own experience | Idea Blueprint for scriptwriting | Pilot 0.1.1 ready for first participant test |
 | [5 Write Your Scripts](05-scripts/README.md) | One idea, a clear explanation and a useful next step | Scripts you can record | Planned |
 | [6 Create and Test Hooks](06-hooks/README.md) | Different openings for the same core idea | Selected hooks and test hypotheses | Planned |
 | [7 Produce Videos in AVA Studio](07-production/README.md) | A manageable production format | Finished video files | Planned |
@@ -25,3 +25,7 @@ Lesson 4 includes its teaching page and first pilot workflow. It accepts Lesson 
 Lessons 5–9 remain outlines of the learning route. Their workflows and finished teaching materials will be added as they are developed.
 
 Keep your confirmed context between lessons. Choose a manageable production scope when planning your first series. The analysis collection is not automatically reduced to a fixed count. Views, followers and sales depend on what happens after publication and are not completion requirements for the early lessons.
+
+## One launch method for every lesson
+
+Copy the lesson's one-line command from its teaching page or the [repository start page](../README.md#run-a-lesson). The chat reads the complete workflow directly from GitHub. Later lessons use the same launch method as their workflows become available. Personal context stays in your own chat and files.

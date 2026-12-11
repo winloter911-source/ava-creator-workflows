@@ -7,3 +7,5 @@ Bring a script with a clear core idea. Write several openings that give the inte
 You will keep selected hooks and test hypotheses. The lesson is complete when the openings fit the same script and can be tested without inventing evidence or changing the promised subject.
 
 [Back to the course map](../README.md).
+
+When this lesson is ready, it will launch with one short command linking to its complete GitHub workflow. Participants will not need to download or attach the workflow.

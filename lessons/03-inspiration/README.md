@@ -2,8 +2,18 @@
 
 Build a collection you can actually use: relevant creators, watched and saved videos, and a clear reason for keeping each one.
 
+## Start the lesson
+
+Send this line in Codex desktop:
+
+```text
+Read the full workflow and run AVA Lesson 3 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/03-inspiration/workflow.en.txt
+```
+
+The chat reads the instructions directly from GitHub. No workflow download is needed.
+
 - [Read the lesson](lesson.md)
-- [Download the workflow](workflow.en.txt)
+- [Read the full workflow instructions](workflow.en.txt)
 - [English launch message](start.en.txt) · [Russian launch message](start.ru.txt)
 - [Printable reference checklist](downloads/reference-checklist.pdf)
 - [Get help](troubleshooting.md)
@@ -16,6 +26,6 @@ You keep a Reference Collection PDF, cumulative text and JSON context, and a com
 
 ## Version and checks
 
-Workflow `ava.lesson-03.en/0.2.0` incorporates feedback from a completed Russian run of 0.1.0. That run produced a confirmed collection and four files. The revised interaction has document and packaging checks; it has not completed a separate live run. See [validation notes](../../docs/compatibility.md).
+Workflow `ava.lesson-03.en/0.2.1` incorporates feedback from a completed Russian run of 0.1.0. That run produced a confirmed collection and four files. The revised interaction has document and packaging checks; it has not completed a separate live run. See [validation notes](../../docs/compatibility.md).
 
 [Back to the course map](../README.md)

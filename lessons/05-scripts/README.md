@@ -7,3 +7,5 @@ Bring the ideas selected for your first series. Turn each into one clear point, 
 You will keep scripts with the spoken lines and visual material needed for recording. The lesson is complete when you can record a script without having to invent its main explanation during the shoot.
 
 [Back to the course map](../README.md).
+
+When this lesson is ready, it will launch with one short command linking to its complete GitHub workflow. Participants will not need to download or attach the workflow.

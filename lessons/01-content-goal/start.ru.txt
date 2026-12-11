@@ -1,0 +1,1 @@
+Прочитай полный workflow и проведи со мной урок 1 AVA на русском: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/01-content-goal/workflow.en.txt

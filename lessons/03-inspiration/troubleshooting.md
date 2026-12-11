@@ -1,5 +1,11 @@
 # Help with Lesson 3
 
+## The chat cannot open the workflow link
+
+The launch line points directly to the complete instructions on GitHub. The chat must read the whole file before starting; a page title or search preview is not enough. It can try the raw file and the readable GitHub page. If link access is unavailable in that session, use a chat that can open the public link and send the same launch line there. You do not need to download or attach the workflow.
+
+Your personal passport is separate. Keep it private and provide it only to your lesson chat when needed. It does not belong in the public repository.
+
 ## Bring your own Lesson 2 context
 
 Attach `content-context.txt` or `content-context.json` from your completed audience lesson. One file is enough. If you supply a path, make it the exact path to that file. The facilitator should read that source and keep your goal, priorities and full audience task map.
@@ -12,7 +18,7 @@ The reference search defaults to English, even if you discuss the lesson in Russ
 
 Say **The card disappeared** to restore the current unanswered question. An ordinary message counts as an answer; you do not need to click again after answering in chat.
 
-Say **Pause** to save the checkpoint. Return to the same chat and say **Continue the lesson**. In a different chat, provide this workflow and the saved `lesson-state.json`. Resume the existing practical step; do not start a new collection simply because the chat changed.
+Say **Pause** to save the checkpoint. Return to the same chat and say **Continue the lesson**. In a different chat, send this lesson's launch line and provide the saved `lesson-state.json`. Resume the existing practical step; do not start a new collection simply because the chat changed.
 
 ## Start the practical step
 

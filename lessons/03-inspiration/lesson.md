@@ -70,11 +70,17 @@ Finally, open **Saved references → Export CSV** and attach that actual file to
 
 ## 4. Run your workflow
 
-You need your own Lesson 2 `content-context.txt` or `content-context.json`, access to Inspiration and the [Lesson 3 workflow](workflow.en.txt). One context file is enough. If you need new collection, your connected Apify account and its costs are separate.
+Open **Codex desktop** and send this one line:
 
-1. Download `workflow.en.txt` using **Download raw file** on GitHub, or Resources in the community lesson.
-2. Open a new Codex desktop chat. Attach the workflow and your own Lesson 2 context.
-3. Paste the entire [launch message](start.en.txt) and send it.
+```text
+Read the full workflow and run AVA Lesson 3 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/03-inspiration/workflow.en.txt
+```
+
+The chat reads the full instructions from GitHub and starts the lesson. You do not need to download or attach the workflow.
+
+Use the chat where you completed Lesson 2, or open a new chat and provide your own Lesson 2 passport when asked. You can paste its contents, attach your own `content-context.txt` or `content-context.json`, or give its exact path. One source is enough.
+
+You also need access to Inspiration. If fresh collection is needed, your connected Apify account and its costs are separate.
 
 The workflow guides you through five steps: **Direction → Creators → Inspiration → Selection → Reference Collection.** It gives you a small practical task, waits for your result and continues from what you have actually completed.
 

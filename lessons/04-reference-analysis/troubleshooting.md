@@ -1,5 +1,11 @@
 # Help with Lesson 4
 
+## The chat cannot open the workflow link
+
+The launch line points directly to the complete instructions on GitHub. The chat must read the whole file before starting; a page title or search preview is not enough. It can try the raw file and the readable GitHub page. If link access is unavailable in that session, use a chat that can open the public link and send the same launch line there. You do not need to download or attach the workflow.
+
+Your personal passport is separate. Keep it private and provide it only to your lesson chat when needed. It does not belong in the public repository.
+
 ## Bring the right context
 
 Use your own final Lesson 3 `content-context.txt` or `content-context.json`. The PDF is useful for reading; the text or JSON carries the complete structured context. One context file is enough. If it is unavailable, give its exact path or paste its full contents. The facilitator should not fill the gap from another person's example or an unrelated chat.
@@ -20,7 +26,7 @@ Tell the chat what you can actually demonstrate. It can simplify a proposed clai
 
 ## The card disappears or I need a break
 
-Send “The card disappeared” to restore the current unanswered question. A normal message counts as an answer. Send “Pause” to save the checkpoint, and “Continue the lesson” in the same chat to resume. In another chat, provide the workflow and your saved `lesson-state.json`.
+Send “The card disappeared” to restore the current unanswered question. A normal message counts as an answer. Send “Pause” to save the checkpoint, and “Continue the lesson” in the same chat to resume. In another chat, send this lesson's launch line and provide your saved `lesson-state.json`.
 
 ## The output looks incomplete
 

@@ -48,9 +48,15 @@ I've prepared a workflow: a file of instructions that guides the AI through this
 
 ## Put it to work
 
-1. Download this lesson's [workflow.en.txt](workflow.en.txt).
-2. Open a new Codex chat. Attach the workflow and **your own** `content-context.txt` or `content-context.json` from Lesson 1. One context file is enough.
-3. Copy and send the [launch message](start.en.txt).
+Open **Codex desktop** and send this one line:
+
+```text
+Read the full workflow and run AVA Lesson 2 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/02-audience/workflow.en.txt
+```
+
+The chat reads the full instructions from GitHub and starts the lesson. You do not need to download or attach the workflow.
+
+Use the chat where you completed Lesson 1, or open a new chat and provide your own Lesson 1 passport when asked. You can paste its contents, attach your own `content-context.txt` or `content-context.json`, or give its exact path. One source is enough.
 
 Choose an option or explain in your own words. You can dictate a normal message if your app supports it. “I don't know yet” is a useful answer too.
 

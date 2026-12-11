@@ -7,3 +7,5 @@ Bring your scripts and chosen openings. Pick a manageable route: record yourself
 You will keep finished video files. The lesson is complete when the exports have been checked for meaning, sound, captions and readability. Production instructions will explain any service accounts or subscriptions needed for the selected route.
 
 [Back to the course map](../README.md).
+
+When this lesson is ready, it will launch with one short command linking to its complete GitHub workflow. Participants will not need to download or attach the workflow.

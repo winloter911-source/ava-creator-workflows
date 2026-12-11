@@ -69,7 +69,15 @@ The workflow also marks whether an idea is ready for scriptwriting or still need
 
 ## 5. Run your workflow
 
-Download the [Lesson 4 workflow](workflow.en.txt). Open a new Codex desktop chat and attach it with your own Lesson 3 `content-context.txt` or `content-context.json`. One context file is enough. Use the [launch message](start.en.txt).
+Open **Codex desktop** and send this one line:
+
+```text
+Read the full workflow and run AVA Lesson 4 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/04-reference-analysis/workflow.en.txt
+```
+
+The chat reads the full instructions from GitHub and starts the lesson. You do not need to download or attach the workflow.
+
+Use the chat where you completed Lesson 3, or open a new chat and provide your own Lesson 3 passport when asked. You can paste its contents, attach your own `content-context.txt` or `content-context.json`, or give its exact path. One source is enough.
 
 The five steps are **Your Collection → Understand the References → Make the Ideas Yours → Shape Your Next Videos → Your Idea Blueprint.**
 

@@ -1,9 +1,1 @@
-Read the entire attached workflow.en.txt and run AVA Lesson 2, Understand Your Audience, with me.
-
-First check that the workflow is actually accessible. If it is missing, ask me to attach it or provide its exact path before starting. Use only context I attach, paste or explicitly identify. Do not search other chats or personal folders for substitute files. If my Lesson 1 context is missing, offer to attach/paste it, provide its exact path or reconstruct the essentials with me.
-
-Use my attached Lesson 1 content-context file as the starting point. Check what is still current and continue from it without repeating answers I have already supplied. If my own context is missing, help me provide or reconstruct it. Do not use a fictional example as my personal information.
-
-Ask one question at a time using real Codex question cards when available. After sending an asynchronous card, keep the turn open and wait for my actual answer. Accept card selections and ordinary messages, including dictated text.
-
-Help me choose one audience for my first content cycle. Keep observations, decisions and assumptions separate. After I confirm the draft, create the four deliverables described in the workflow in a new output folder, preserving my Lesson 1 files. Start the lesson now.
+Read the full workflow and run AVA Lesson 2 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/02-audience/workflow.en.txt

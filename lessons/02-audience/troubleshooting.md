@@ -1,5 +1,11 @@
 # Help with Lesson 2
 
+## The chat cannot open the workflow link
+
+The launch line points directly to the complete instructions on GitHub. The chat must read the whole file before starting; a page title or search preview is not enough. It can try the raw file and the readable GitHub page. If link access is unavailable in that session, use a chat that can open the public link and send the same launch line there. You do not need to download or attach the workflow.
+
+Your personal passport is separate. Keep it private and provide it only to your lesson chat when needed. It does not belong in the public repository.
+
 ## I cannot find my Lesson 1 passport
 
 Attach your own `content-context.txt` or `content-context.json` if you have either file. A readable PDF or pasted passport can also work. If none is available, say so. The workflow will reconstruct the minimum context with you: your topic, main goal and relevant offer or experience. It should not make you repeat the full first lesson.

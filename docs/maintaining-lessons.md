@@ -10,7 +10,7 @@ Within a finished lesson, use these names where the material exists:
 
 - `lesson.md` for the main English explanation and exercise.
 - `workflow.en.txt` for the complete, self-contained English workflow.
-- `start.en.txt` for a ready-to-copy launch message.
+- `start.en.txt` for the single ready-to-copy command containing the direct public workflow URL.
 - `troubleshooting.md` for participant help.
 - `downloads/` for printable guides and other downloads.
 - `examples/` for clearly labeled examples and matching context files.
@@ -32,6 +32,16 @@ Use the [lesson outline](../templates/lesson-template.md) as a starting point. T
 Place a **Time** block near the result in every lesson. Give a practical total range and a short stage-by-stage breakdown that adds up to it. Name the relevant scope and starting inputs, such as an existing collection of six references.
 
 Separate active work from waiting for data collection, rendering, AI replies or file generation. Mark unmeasured timings as planning estimates; one participant's elapsed chat time is not a typical duration. Explain when existing work saves time, when a larger scope adds time and how to pause and resume. Keep the native Skool lesson and teaching page consistent. Do not reduce the agreed work just to fit the estimate.
+
+## Launch every lesson from its public link
+
+Use one short command with the direct URL of the lesson's complete `workflow.en.txt`. Keep all operational instructions inside that file, including an opening version, complete-read gate and final end marker. A title, search result or truncated response is insufficient. If a tool truncates output, read the remaining content; if the file cannot be accessed, explain the limitation rather than inventing a session.
+
+Participants do not download or attach workflows, clone the repository or copy a second prompt. Keep the exact launch line consistent across `start.en.txt`, README, the teaching page, native Skool copy and illustrations or PDF guides. Existing alternative launch paths should point to the same instructions. Do not give planned lessons a working launch link before their complete workflow exists.
+
+Personal context is separate from public lesson instructions. Reuse confirmed participant context already supplied in the same conversation; in a new chat, ask only for the missing personal input. Do not assume cross-chat memory or search unrelated folders. Private passports, exports and media must never be committed to this repository. Explain any actual collection or source-media inputs when their practical step needs them.
+
+Before publication, verify the public file is readable in full, the marker matches the lesson, launch routes resolve correctly and old mandatory-download instructions are removed from active materials. A retrieval/structure check does not count as a completed participant run.
 
 ## Maintain the workflow and outputs
 

@@ -73,11 +73,15 @@ If you don't know your starting numbers, say so. Your passport can record “not
 
 I've prepared a workflow: a file of instructions that guides the AI through this lesson. Allow roughly 10–15 minutes for the conversation, plus time to create your files.
 
-1. Download [workflow.en.txt](workflow.en.txt).
-2. Open a new Codex desktop chat and attach it.
-3. Copy and send the [launch message](start.en.txt).
+Open a new **Codex desktop** chat. Copy and send this one line:
 
-The [setup guide](../../README.md#run-the-lesson) walks through the same steps. You don't need to write a prompt from scratch or set up AVA Studio for this lesson.
+```text
+Read the full workflow and run AVA Lesson 1 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/01-content-goal/workflow.en.txt
+```
+
+The chat reads the full instructions from GitHub and starts the lesson. You do not need to download or attach the workflow.
+
+You do not need to set up AVA Studio for this lesson.
 
 You'll move through five stages: **Introduction → Starting point → Priorities → Foundations → Passport**. The questions adapt to whether you're starting from zero or already publishing.
 

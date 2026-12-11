@@ -1,7 +1,1 @@
-Read the entire attached workflow.en.txt and run AVA Lesson 3, Find References in Inspiration, with me.
-
-Use my supplied Lesson 2 content-context file. If an input is missing, ask for that file, its contents or its exact path. Do not use other chats or personal folders as substitutes.
-
-Use real question cards when available, one at a time, and wait for my actual answer. Accept normal messages and dictated text. Explain each practical action before asking for progress. Search in English by default. Before the first search, explain how to choose a useful reference and save it with the heart in Inspiration. Reuse completed work and wait for the actual Saved references CSV.
-
-Preserve my goal, ordered priorities, full audience task map and all selected references. Carry the full collection into Lesson 4 unless I choose otherwise. After I confirm the result, create and check the four deliverables in a new output folder. Start now.
+Read the full workflow and run AVA Lesson 3 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/03-inspiration/workflow.en.txt

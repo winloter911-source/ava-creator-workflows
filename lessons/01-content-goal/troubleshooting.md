@@ -1,11 +1,17 @@
 # Help with Lesson 1
 
+## The chat cannot open the workflow link
+
+The launch line points directly to the complete instructions on GitHub. The chat must read the whole file before starting; a page title or search preview is not enough. It can try the raw file and the readable GitHub page. If link access is unavailable in that session, use a chat that can open the public link and send the same launch line there. You do not need to download or attach the workflow.
+
+Your personal passport is separate. Keep it private and provide it only to your lesson chat when needed. It does not belong in the public repository.
+
 ## The AI summarizes the file instead of starting
 
 Send:
 
 ```text
-Run the attached workflow as an interview with me. Do not summarize it or create a new app. Start with the first question and wait for my answer.
+Run the complete linked workflow as an interview with me. Do not summarize it or create a new app. Start with the first question and wait for my answer.
 ```
 
 ## A question card disappears
@@ -41,7 +47,3 @@ First check whether you have confirmed the draft. After confirmation, ask the AI
 ## Question cards are unavailable
 
 This release targets Codex desktop with question-card tools. The AI should explain when they are unavailable. You may choose to continue as a text interview, but that will not reproduce the tested card interface.
-
-## The AI says it read a link, but missed part of the workflow
-
-Download `workflow.en.txt`, attach the file and ask it to read the entire attachment before continuing. Reading a GitHub page title or a search snippet is not sufficient to run the lesson.
