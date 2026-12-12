@@ -62,3 +62,10 @@ Update `manifest.json` with the SHA-256 hash and byte size of each distributable
 Record the change in [CHANGELOG.md](../CHANGELOG.md). Update the course map when a lesson's status changes and [compatibility notes](compatibility.md) when a live test or supported environment changes. A structural check and a participant test are different kinds of evidence.
 
 For a GitHub update, inspect the current remote state, commit the intended files and verify the resulting paths and content before sharing the final link. Add public workflow URLs to community materials only after those URLs exist.
+
+
+## Maintain the later-lesson handoffs
+
+Use [lesson-handoffs.md](lesson-handoffs.md) for cumulative identity and readiness rules. Keep all carried task/reference/idea records, and link script revisions, opening variants, reviewed videos, actual publications and dated result snapshots explicitly. A working batch is not a silent deletion of the remaining queue.
+
+New written workflows may be available on GitHub as clearly labeled drafts before their first live participant run. Keep that status distinct from community publication. The author review/Skool preparation package and personal outputs belong outside this repository. Use [pilot-checks-05-09.md](pilot-checks-05-09.md) for meaningful first-run checks; do not relabel document checks or fictional examples as participant completion.

@@ -1,5 +1,5 @@
 {
-  "release": "1.5.0",
+  "release": "1.6.0",
   "files": [
     {
       "path": ".gitattributes",
@@ -18,28 +18,38 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "04624f1279172c916820d8090b9fa24e38125e7bf56152b572825cc8e09b1d61",
-      "bytes": 8884
+      "sha256": "531485189c50b136c622d1e17189e4d5882d4611d1a78bf40d9a649e08d2f3da",
+      "bytes": 10038
     },
     {
       "path": "README.md",
-      "sha256": "e67d2c8e3823e578ae23bf610ffc02df07a1fe91fe8c9cccedd7baaf06edd9f1",
-      "bytes": 4741
+      "sha256": "e606bf7ff6291c549a9830afb1de7ba7e24baf3fad9ae6697d925d07ae679c19",
+      "bytes": 6377
     },
     {
       "path": "VERSION",
-      "sha256": "64d23f858ef51b0f996e4966d4e27c0371b437e2d2787890b1f7ad22d4ec5663",
+      "sha256": "cb1d9a30bc4ab8a397f39b7d786bb82aca0b816077eefc35d7c822017d75f6a5",
       "bytes": 6
     },
     {
       "path": "docs/compatibility.md",
-      "sha256": "e6ffc02a7b707ba9eda4be4dd69a120e81ac825cada8eb3390eecd85fa1255e9",
-      "bytes": 14569
+      "sha256": "e4a20179971fb1cefd89ac4b68779dee87f59f0e1e48f1602dbec1160a0a7a17",
+      "bytes": 17887
+    },
+    {
+      "path": "docs/lesson-handoffs.md",
+      "sha256": "7d24c94fe6480fb6f71a38aa0ba571f513078c6b0a24fed5bc8accec05662e9c",
+      "bytes": 4157
     },
     {
       "path": "docs/maintaining-lessons.md",
-      "sha256": "04cd0f62359dd8866818384f7337d20695846edfe4d25fdd970db31641f72d45",
-      "bytes": 6535
+      "sha256": "a9305d4b1b7dc9a48b563a786911fac21bf491441eb386fbd6a6e6b9d6b60cdc",
+      "bytes": 7330
+    },
+    {
+      "path": "docs/pilot-checks-05-09.md",
+      "sha256": "a0983c53a3cee82c8702d8091f9b4639496c7abab9ddd067f882d16ac52f4cae",
+      "bytes": 4236
     },
     {
       "path": "lessons/01-content-goal/downloads/lesson-guide.pdf",
@@ -223,33 +233,183 @@
     },
     {
       "path": "lessons/05-scripts/README.md",
-      "sha256": "7b751edbea6ce1383bffa0cc05ec077429b42ca7e6e1e19ae4d6f8d056640db9",
-      "bytes": 791
+      "sha256": "1da9217a0687dc75325fe0cd8ee6b7b54c4de163eacd6b422ec58c41fd7add78",
+      "bytes": 1352
+    },
+    {
+      "path": "lessons/05-scripts/example.md",
+      "sha256": "4ce49c753cb0a03fd86d08e88916cf3711d1c499419c547e218efc184941418f",
+      "bytes": 1889
+    },
+    {
+      "path": "lessons/05-scripts/lesson.md",
+      "sha256": "eb9e4124e2e4521c6b640d06b01fb6e9d41d56dd130c63df830d3d536e79cc6d",
+      "bytes": 5165
+    },
+    {
+      "path": "lessons/05-scripts/start.en.txt",
+      "sha256": "e9d7378e8604945d167eee374e78924a0eb343fbe9bb03bf686fd683ddf50801",
+      "bytes": 168
+    },
+    {
+      "path": "lessons/05-scripts/start.ru.txt",
+      "sha256": "c6934d7a93046921b7a15dde2b749b494f47cdf561713f4b8e7e133a2514ea25",
+      "bytes": 222
+    },
+    {
+      "path": "lessons/05-scripts/troubleshooting.md",
+      "sha256": "a303b44abd7643cd041f4b27fe8fa5d5da55bf47568b146eb5869dfa3ddbaf6f",
+      "bytes": 1622
+    },
+    {
+      "path": "lessons/05-scripts/workflow.en.txt",
+      "sha256": "01642575e730570ec5add57b7869be54176b76b9fab1647046aaa640a98e88e9",
+      "bytes": 28201
     },
     {
       "path": "lessons/06-hooks/README.md",
-      "sha256": "25b2b8286ae93aa7edff09b5985c739c0825d8bbdf59c56c23c0caccc35369a9",
-      "bytes": 769
+      "sha256": "10312c46960c9e2a7a238895220f618e1a98e10850a12d57fc7feb60d80f6304",
+      "bytes": 1344
+    },
+    {
+      "path": "lessons/06-hooks/example.md",
+      "sha256": "7d5b8128fc72a017ae15d1befaa3d4a0480fe16330e1a48dd2e6be3823f83a73",
+      "bytes": 1918
+    },
+    {
+      "path": "lessons/06-hooks/lesson.md",
+      "sha256": "c26c317cb212e75e001601ac025acad633dc47a09aab99399ee67640e56a163c",
+      "bytes": 4697
+    },
+    {
+      "path": "lessons/06-hooks/start.en.txt",
+      "sha256": "9792bf9fe4cd7bff89b3781b8a1044509afb085db5385f81d83428cba36317f5",
+      "bytes": 166
+    },
+    {
+      "path": "lessons/06-hooks/start.ru.txt",
+      "sha256": "422ba2ca416b06c03913ed5f51d2e9c9239cd55066a32dc3699da7e0c011920f",
+      "bytes": 220
+    },
+    {
+      "path": "lessons/06-hooks/troubleshooting.md",
+      "sha256": "23c41f5dd09bdd7c0ad98925740f5d799873f31c9248d7f96c3fb73c803c26c0",
+      "bytes": 1590
+    },
+    {
+      "path": "lessons/06-hooks/workflow.en.txt",
+      "sha256": "cdf58c71dac253740f51c90cb2bd14fea3a984dff3382590b1bfe910e75ae2a9",
+      "bytes": 27738
     },
     {
       "path": "lessons/07-production/README.md",
-      "sha256": "710baf25fb107b4b1c5e2c0c3c73b4dc189557bc0267e5574da14531a52679aa",
-      "bytes": 777
+      "sha256": "27d7251519d7cf3569e2247c9fee945f23e084ff29532161136e50cc05bf5ead",
+      "bytes": 1463
+    },
+    {
+      "path": "lessons/07-production/example.md",
+      "sha256": "ba7e6e9eac3829052cf18cc4fb88458af0386fd96c215833be5c03255fea1fc2",
+      "bytes": 2014
+    },
+    {
+      "path": "lessons/07-production/lesson.md",
+      "sha256": "79da8531029f91d6ff3f97a320f3f9c96cbb8e90d992b26a5ffe8dc269897996",
+      "bytes": 4849
+    },
+    {
+      "path": "lessons/07-production/start.en.txt",
+      "sha256": "69a4b6c02abca67f2485c5ddf889dd9c8e67824b1c044a72dc281e062d73dd9d",
+      "bytes": 171
+    },
+    {
+      "path": "lessons/07-production/start.ru.txt",
+      "sha256": "b8fd782e8f715d7d0be58bfbc6ec2cc9676cc846ea57e9deb9a256b023eb15b9",
+      "bytes": 225
+    },
+    {
+      "path": "lessons/07-production/troubleshooting.md",
+      "sha256": "6683840312e03a5b6fff06348bbb97a18bdbf8b0ccc6b36e55118ac0ce35f117",
+      "bytes": 1887
+    },
+    {
+      "path": "lessons/07-production/workflow.en.txt",
+      "sha256": "dd3cc71c2dd917ab30a5ad9d6d4e58e85c82ad6031dc7869b9147b34a5087f54",
+      "bytes": 31674
     },
     {
       "path": "lessons/08-publishing/README.md",
-      "sha256": "d586808fb6ad303b18a295b54a576c3d195a3e7cc0223589d4116dd90f083ff2",
-      "bytes": 781
+      "sha256": "427e526472bad18f3af28f370d2d62bef6ffe044ae719ccef12af19fd17d7aa3",
+      "bytes": 1447
+    },
+    {
+      "path": "lessons/08-publishing/example.md",
+      "sha256": "f850403a82743eb38ff9d5f64a5f6cbad2e9b0a244f8b6e15c8ed00ce2324d23",
+      "bytes": 2034
+    },
+    {
+      "path": "lessons/08-publishing/lesson.md",
+      "sha256": "0bb0f427eedb0249a70dcdc0efd4fe4da58a8c5c4c06667977a2dd97a67180de",
+      "bytes": 4720
+    },
+    {
+      "path": "lessons/08-publishing/start.en.txt",
+      "sha256": "36fc986b6329ef2a4be730901eb309b5565d21582bc926477df4e9eb91a76fde",
+      "bytes": 171
+    },
+    {
+      "path": "lessons/08-publishing/start.ru.txt",
+      "sha256": "150507319e9ee61a78e984c91709b3483e57e62c92c9e6c7e8bc36ad05e85eac",
+      "bytes": 225
+    },
+    {
+      "path": "lessons/08-publishing/troubleshooting.md",
+      "sha256": "e73f26d1af32bbade4d9c88b0b505ee88e611fc3f768eb9059669c79dcab0130",
+      "bytes": 1960
+    },
+    {
+      "path": "lessons/08-publishing/workflow.en.txt",
+      "sha256": "8d6c674fbbbc32924942aeb0348ab14d0ba2614f24978a24f2c8e7f162b63bb3",
+      "bytes": 32710
     },
     {
       "path": "lessons/09-review/README.md",
-      "sha256": "feb0044836a96c7966e11d28c12d77ec7595ac221010652fb32389fccb59a77c",
-      "bytes": 727
+      "sha256": "c3baa1ae94b49f534ea903243b540ced2342a988da6a59d90dc000eaf05e4cf2",
+      "bytes": 1425
+    },
+    {
+      "path": "lessons/09-review/example.md",
+      "sha256": "454af0b16e7b2345540c7a46e0d7d253039cf06b3053c635d0aff169de0eacfd",
+      "bytes": 3633
+    },
+    {
+      "path": "lessons/09-review/lesson.md",
+      "sha256": "343ac167982e60a28f7b8f0d4b4bc0ff4af4f420aeaa3b92e73ad4dada782606",
+      "bytes": 4697
+    },
+    {
+      "path": "lessons/09-review/start.en.txt",
+      "sha256": "b20e42b1234e987fc3a3b2b52bf5129b3c428198d7dd8719ffa88f4b57ecdbd3",
+      "bytes": 167
+    },
+    {
+      "path": "lessons/09-review/start.ru.txt",
+      "sha256": "4556e15182a5444026d8b961c6e1d3160efa1986fe2f965b13c9e5084b465538",
+      "bytes": 221
+    },
+    {
+      "path": "lessons/09-review/troubleshooting.md",
+      "sha256": "6eea79e76df5e4d86a56369c15ab40cf4db0795c2668124ce28dcc304c6026e6",
+      "bytes": 2018
+    },
+    {
+      "path": "lessons/09-review/workflow.en.txt",
+      "sha256": "b3e4a456611f681707d1877c06d6fdcd0631461c21e96aea892d270efd778564",
+      "bytes": 32768
     },
     {
       "path": "lessons/README.md",
-      "sha256": "dce3d580477027160c158d2bd4f504f0cbc37280af5bd4b81aeb05badf1d04cf",
-      "bytes": 4218
+      "sha256": "fc94b86c65afe714ebaee40af8ddb6529a27d0f718183ba908e31f4bf921eb99",
+      "bytes": 4891
     },
     {
       "path": "skills/ava-reference-video-analysis/SKILL.md",

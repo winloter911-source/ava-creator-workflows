@@ -40,7 +40,47 @@ Read the full workflow and run AVA Lesson 4 with me: https://raw.githubuserconte
 
 [Read the lesson](lessons/04-reference-analysis/lesson.md) · [Get help](lessons/04-reference-analysis/troubleshooting.md)
 
-Lesson 4 is prepared for its first participant test. Lessons 5–9 are planned; their launch lines will be added when their complete workflows are ready. The [course map](lessons/README.md) describes the full path. An available file is not a claim that a full live run has been completed; see [validation notes](docs/compatibility.md).
+### Lesson 5 — Write Your Scripts
+
+```text
+Read the full workflow and run AVA Lesson 5 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/05-scripts/workflow.en.txt
+```
+
+[Read the lesson](lessons/05-scripts/lesson.md) · [Get help](lessons/05-scripts/troubleshooting.md)
+
+### Lesson 6 — Create and Test Hooks
+
+```text
+Read the full workflow and run AVA Lesson 6 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/06-hooks/workflow.en.txt
+```
+
+[Read the lesson](lessons/06-hooks/lesson.md) · [Get help](lessons/06-hooks/troubleshooting.md)
+
+### Lesson 7 — Produce Videos in AVA Studio
+
+```text
+Read the full workflow and run AVA Lesson 7 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/07-production/workflow.en.txt
+```
+
+[Read the lesson](lessons/07-production/lesson.md) · [Get help](lessons/07-production/troubleshooting.md)
+
+### Lesson 8 — Publish Your First Series
+
+```text
+Read the full workflow and run AVA Lesson 8 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/08-publishing/workflow.en.txt
+```
+
+[Read the lesson](lessons/08-publishing/lesson.md) · [Get help](lessons/08-publishing/troubleshooting.md)
+
+### Lesson 9 — Review and Repeat
+
+```text
+Read the full workflow and run AVA Lesson 9 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/09-review/workflow.en.txt
+```
+
+[Read the lesson](lessons/09-review/lesson.md) · [Get help](lessons/09-review/troubleshooting.md)
+
+Lessons 4–9 are prepared for their first full participant tests. Lessons 5–9 now include complete draft workflows, teaching copy and fictional examples. An available file is not a claim of a completed live run; see the [course map](lessons/README.md), [handoff guide](docs/lesson-handoffs.md) and [validation notes](docs/compatibility.md).
 
 ## Work through the questions
 

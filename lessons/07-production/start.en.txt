@@ -1,0 +1,1 @@
+Read the full workflow and run AVA Lesson 7 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/07-production/workflow.en.txt

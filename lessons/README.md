@@ -8,11 +8,11 @@ Work from your intended result toward your first published videos. Each lesson p
 | [2 Understand Your Audience](02-audience/lesson.md) | Who you want to reach and what makes your content relevant to them | Audience Passport and reference criteria | Two Russian runs completed; latest small refinements need a focused check |
 | [3 Find References in Inspiration](03-inspiration/lesson.md) | Creators and videos relevant to your audience | Saved reference collection and complete analysis list | Russian 0.1.0 run completed; link-launch revision 0.2.1 checked |
 | [4 Analyze and Adapt Ideas](04-reference-analysis/lesson.md) | Let AI inspect references, then adapt useful elements with your own experience | Idea Blueprint for scriptwriting | Pilot 0.3.0 with guided tool setup; first participant test pending |
-| [5 Write Your Scripts](05-scripts/README.md) | One idea, a clear explanation and a useful next step | Scripts you can record | Planned |
-| [6 Create and Test Hooks](06-hooks/README.md) | Different openings for the same core idea | Selected hooks and test hypotheses | Planned |
-| [7 Produce Videos in AVA Studio](07-production/README.md) | A manageable production format | Finished video files | Planned |
-| [8 Publish Your First Series](08-publishing/README.md) | Publication and the viewer's next action | Published videos and a publication log | Planned |
-| [9 Review and Repeat](09-review/README.md) | What happened and what to try next | Review and next-series plan | Planned |
+| [5 Write Your Scripts](05-scripts/lesson.md) | Supported spoken words and practical visual beats | Script Pack and copyable scripts | Complete draft 0.1.0; first live test pending |
+| [6 Create and Test Hooks](06-hooks/lesson.md) | Different openings that join the same body | Hook Test Plan, selected variants and hypotheses | Complete draft 0.1.0; first live test pending |
+| [7 Produce Videos in AVA Studio](07-production/lesson.md) | One feasible route, real assets and media review | Reviewed video exports and Production Pack | Complete draft 0.1.0; first live test pending |
+| [8 Publish Your First Series](08-publishing/lesson.md) | A working viewer path and actual publication | Published series and a verified-status publication log | Complete draft 0.1.0; first live test pending |
+| [9 Review and Repeat](09-review/lesson.md) | Real goal-linked evidence and the next useful change | Review, next-series plan and repeatable process | Complete draft 0.1.0; first live test pending |
 
 Lesson 1 includes a written lesson, English and Russian workflows, launch instructions, a PDF guide and fictional output examples. Its Russian workflow completed a live participant test. A separate full English run has not yet been recorded. See [compatibility and validation](../docs/compatibility.md).
 
@@ -22,10 +22,10 @@ Lesson 3 includes a written lesson, self-contained workflow, launch messages, pr
 
 Lesson 4 includes its teaching page, pilot workflow and installable reference-analysis skill with setup guidance and a transcription helper. It accepts Lesson 3's actual cumulative context, keeps the full selected collection and installs missing media tools when authorized. AI drafts the first evidence-based breakdown; the participant reviews it and contributes original material. Missing source access and tool capabilities remain explicit. A six-reference handoff has document checks; execution by a participant remains to be tested.
 
-Lessons 5–9 remain outlines of the learning route. Their workflows and finished teaching materials will be added as they are developed.
+Lessons 5–9 include English teaching pages, complete single-link workflows, English/Russian launch lines, practical help and clearly fictional worked examples. They preserve the tested card block and cumulative context. Document and handoff checks do not establish live production, publication, analytics or participant PDF generation. Use the [handoff guide](../docs/lesson-handoffs.md) and [first-pilot checklist](../docs/pilot-checks-05-09.md) when reviewing them after Lesson 4.
 
 Keep your confirmed context between lessons. Choose a manageable production scope when planning your first series. The analysis collection is not automatically reduced to a fixed count. Views, followers and sales depend on what happens after publication and are not completion requirements for the early lessons.
 
 ## One launch method for every lesson
 
-Copy the lesson's one-line command from its teaching page or the [repository start page](../README.md#run-a-lesson). The chat reads the complete workflow directly from GitHub. Later lessons use the same launch method as their workflows become available. Personal context stays in your own chat and files.
+Copy the lesson's one-line command from its teaching page or the [repository start page](../README.md#run-a-lesson). The chat reads the complete workflow directly from GitHub. All nine workflows now use this same launch method; their validation status remains separate. Personal context stays in your own chat and files.

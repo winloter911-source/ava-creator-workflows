@@ -1,5 +1,13 @@
 # Change history
 
+## 1.6.0 — 2026-12-11
+
+- Prepare complete English drafts for Lessons 5–9: scripts, openings, production, publication and review. Each includes a self-contained 0.1.0 workflow, one-line launches, teaching copy, time breakdown, practical help and a fictional worked example.
+- Preserve the tested question-card block, full idea queue, original goal and cumulative context. Add script/variant/video/post/snapshot identities and explicit readiness so plans are not mistaken for completed work.
+- Make AI draft actual scripts and opening packages; support both footage and animated production routes with current-build checks, separate service costs and actual exported-media review.
+- Add concrete publication payloads, authorization reuse, scheduling/trial distinctions and retry reconciliation. Review real evidence with explicit metric definitions, missing data and attribution limits before planning the next series.
+- Add cross-lesson handoff documentation and first-pilot scenarios. All five new lessons remain drafts awaiting live participant tests; no Studio render, account publication, analytics integration or participant PDF run is claimed.
+
 ## 1.5.0 — 2026-12-11
 
 - Make guided setup and AI-assisted source inspection the normal Lesson 4 route in workflow `ava.lesson-04.en/0.3.0`. Reuse existing authorization, ask once when needed, install missing components and verify them before drafting the first breakdown.

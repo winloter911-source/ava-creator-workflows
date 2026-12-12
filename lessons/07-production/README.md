@@ -1,11 +1,23 @@
-# Lesson 7 Produce Videos in AVA Studio
+# Lesson 7 — Produce Videos in AVA Studio
 
-Status: planned. The guided workflow and finished lesson are not available yet.
+Turn approved scripts and openings into video files you have actually watched, heard and checked.
 
-Bring your scripts and chosen openings. Pick a manageable route: record yourself and use AI editing, or produce an animated video with narration. You only need one route to make your first series.
+## Start the draft workflow
 
-You will keep finished video files. The lesson is complete when the exports have been checked for meaning, sound, captions and readability. Production instructions will explain any service accounts or subscriptions needed for the selected route.
+```text
+Read the full workflow and run AVA Lesson 7 with me: https://raw.githubusercontent.com/winloter911-source/ava-creator-workflows/main/lessons/07-production/workflow.en.txt
+```
 
-[Back to the course map](../README.md).
+Use your confirmed context from Lesson 6 in the same chat, or supply your own previous TXT/JSON when asked. One source is enough. The assistant reads the complete instructions from GitHub; no workflow download or second prompt is required.
 
-When this lesson is ready, it will launch with one short command linking to its complete GitHub workflow. Participants will not need to download or attach the workflow.
+- [Read the lesson](lesson.md)
+- [Full workflow](workflow.en.txt)
+- [English launch](start.en.txt) · [Russian launch](start.ru.txt)
+- [Practical help](troubleshooting.md)
+- [Worked fictional example](example.md)
+
+**Status:** prepared draft `ava.lesson-07.en/0.1.0` for a first participant pilot. The materials and handoff contracts have document checks; a completed live run is not claimed. Lesson 4's newest workflow is also awaiting its full participant test, so later refinements may change the handoff details. See [validation notes](../../docs/compatibility.md).
+
+Requires a supported AVA Studio installation and actual media access for the selected route. External AI services use the participant's own accounts. Software execution, exported-video QA and the full participant lesson are not live-tested by this draft.
+
+[Back to the course map](../README.md)

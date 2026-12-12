@@ -93,3 +93,22 @@ The native question-card waiting behavior is based on the tested session and its
 The primary launch route now sends one short command pointing directly to the complete public workflow. Versions 1.0.1 (Lesson 1), 0.2.2 (Lesson 2), 0.2.1 (Lesson 3) and 0.1.1 (Lesson 4) add a complete-read gate and end marker. The existing core question-card blocks and lesson outcomes are preserved. Available confirmed context from the same conversation can be reused; a new chat still needs the participant's personal input.
 
 Checks cover one-line launch targets, complete file retrieval, end markers, removal of mandatory workflow-download steps from active launch copy and preservation of the prior question-card blocks. These are retrieval and document checks, not a fresh live participant run or a guarantee of link access in every client. If the current session cannot read either the raw file or GitHub page in full, the assistant must report the limitation before facilitating. No full live link-launch test is claimed in this release.
+
+
+## Lessons 5–9 — prepared drafts, release 1.6.0
+
+Workflows `ava.lesson-05.en/0.1.0` through `ava.lesson-09.en/0.1.0` are complete written drafts for their first participant pilots. Each has five stages, the preserved tested question-card block, a complete-read/end-marker gate, one-line English/Russian launches, time planning, recovery, final confirmation and cumulative file-output instructions. Their examples are fictional teaching material, not observed participant results.
+
+The handoff extends the existing `ava.content-passport/1.1` format additively: `script_development`, `hook_development`, `production`, `publication`, `performance_review` and `next_series`. Earlier goal/priorities, full audience task map, references, ideas and explicit pending items must remain intact. A single readable personal TXT or JSON is sufficient input. The [handoff guide](lesson-handoffs.md) describes the contract.
+
+Document checks cover the five-stage structure, exact card-block preservation, complete launch targets/end markers, timing arithmetic, local links, carried IDs/revisions, fictional-example boundaries, output requirements and the source manifest. These checks do not run the interviews or establish real media production, publication, scheduling, analytics retrieval or participant PDF generation. The newest Lesson 4 route also awaits its complete participant run; its real output may reveal handoff refinements. Use the [pilot scenarios](pilot-checks-05-09.md) to record the next execution checks.
+
+### Studio and platform scope
+
+On 11 December 2026, the public [AVA Studio README](https://github.com/winloter911-source/ava-studio) and [latest published release v1.0.1](https://github.com/winloter911-source/ava-studio/releases/tag/v1.0.1) were inspected. The public installer described Apple Silicon Mac, macOS 14+ and a Codex backend; Windows and a Claude execution backend were not supported by that build. Participant workflows must recheck current released support and their installed version. Local development features do not establish public-release availability.
+
+Production distinguishes recorded footage from narrated animation and uses the participant's own configured external-service accounts when needed. Earlier media-analysis setup can be reused. A video is ready only after actual export inspection and any required participant checks; a render receipt is insufficient.
+
+Publication uses actual available Studio or native-platform features. Trial Reels and scheduling are conditional. [Instagram's Trial Reels announcement](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/) supports the distinction between a trial and sharing that same post more widely; current account behavior must still be checked. Future scheduled posts remain pending. An ambiguous submission must be reconciled before retrying. No live account mutation was performed while preparing these drafts.
+
+Review distinguishes actual post snapshots from account-level results and unavailable values from measured zero. It does not infer completion rate from average watch time, assign account growth to a post without evidence, or present sequential organic comparisons as randomized experiments. The numerical example demonstrates arithmetic and uncertainty only.
