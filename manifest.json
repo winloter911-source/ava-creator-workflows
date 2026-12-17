@@ -18,8 +18,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "ce2fb82eb6289f7f3ea4e1be27ba78ebb22977e103a28df59cd0251380440a76",
-      "bytes": 10795
+      "sha256": "f0731c96223849230bc2643c6f56bc9f49ef65c2bd91aa8978408f2e735df624",
+      "bytes": 11100
     },
     {
       "path": "README.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "docs/compatibility.md",
-      "sha256": "c9b16e1b4d3b15170e1b1200f33847646651b8919435886691f1e1371930708c",
-      "bytes": 21100
+      "sha256": "3f55d681c41194d900549dcc95e089953b10e9d380b8796ac7961e0e1c7ef908",
+      "bytes": 21748
     },
     {
       "path": "docs/lesson-handoffs.md",

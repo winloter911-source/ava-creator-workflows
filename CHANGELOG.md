@@ -6,7 +6,8 @@
 - Add a practical first-action route while retaining every confirmed task, reference, idea and deferred variant.
 - Distinguish text on screen from ASR, add concise Studio navigation and a reusable production brief, and clarify scheduling/no-data checkpoints.
 - Add twelve original illustrated lesson aids with editable SVG sources. Preserve the tested question-card block, one-line launches and timing ranges.
-- Prepare native Skool lesson packages and existing aligned covers for six separate course cards. Remote publication is verified in the author publication record.
+- Publish six separate Skool course cards for Lessons 4–9 and verify each in member preview: complete text, both diagrams and the launch link. Check cover alignment and classroom order.
+- Record a subsequent native Studio Animated Reel technical test: a 26.8-second MP4 exported successfully; full decoding and sampled-frame checks passed. The test video is excluded from course materials; subjective listening and independent participant testing remain unverified.
 
 ## 1.6.0 — 2026-12-11
 
