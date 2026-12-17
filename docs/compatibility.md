@@ -1,5 +1,19 @@
 # Compatibility and validation
 
+## Lessons 4–9 — author rehearsal, release 1.7.0
+
+On 16 December 2026, an author review exercised the course handoffs and inspected actual reference media. This is not an independent live participant run, a completed native-card interview, or evidence that the offer sells.
+
+- Lesson 4: six references from the explicitly supplied completed Lesson 3 collection were retrieved as decodable MP4 files. Identity, duration and hashes were recorded; local Whisper produced timestamped transcripts; 48 sampled frames were inspected. Speech and written-opening claims were kept separate. Full motion, complete audio listening and the creators' performance/software claims were not independently verified. Private source files and personal context are excluded from this repository.
+- Lessons 5–6: a separate fictional scenario produced one complete script, five opening candidates, two selected variants with an identical body revision, and an explicitly deferred second idea. The author checked the promise and joins. These are author choices in a teaching fixture, not participant answers or audience test results.
+- Lesson 7: two original 720 × 1280 technical MP4 fixtures were rendered with local FFmpeg and system speech, fully decoded, and sampled frames inspected. One export's recognized words matched the supplied narration after normalization. The shared body audio file was identical. These are local technical fixtures, not AVA Studio renders; full audiovisual QA and independent sound listening remain pending. The actual local Studio interface was inspected for Edit Footage and Animated Reel. No generation job or paid voice action was submitted. Current public-release support still requires checking on the participant's computer.
+- Lesson 8: exact draft records were retained without invented accounts, post IDs or publication dates. The no-publication checkpoint was exercised. No Instagram posting, scheduling or trial action was performed. Course publication in Skool is a separate action.
+- Lesson 9: with no real posts, the rehearsal retained a checkpoint. A separate explicitly fictional analytics exercise verified save-to-reach arithmetic (0.1875% and 1.80%), missing values, small-sample limits and a concrete next-series direction. It is not a result of the technical video fixtures.
+- Packaging: the six-page private rehearsal PDF was generated from canonical records, rendered and visually inspected. JSON/TXT, script/hook/version identities and pending-state boundaries were checked. All 12 original lesson diagrams were inspected. Workflow launch/end markers, relative links, timing sums and byte-identical preservation of the existing question-card blocks were checked.
+
+Revisions `ava.lesson-04.en/0.4.0` and `ava.lesson-05.en/0.2.0` through `ava.lesson-09.en/0.2.0` make the first useful action explicit, preserve the complete queue, strengthen written-versus-spoken source checks, and add a short verified local Studio route and reusable production brief. Every teaching page retains the time estimate and one-link launch. Independent participant testing, a complete Studio production run, live social publication and real audience analytics remain separate validation work.
+
+
 ## Supported route for this release
 
 Use Codex desktop with real question-card and file-creation tools. The workflow names tools conditionally and requires the assistant to respect the capabilities and permissions actually available in the current session.

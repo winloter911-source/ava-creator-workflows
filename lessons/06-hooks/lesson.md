@@ -18,9 +18,15 @@ In this lesson, the assistant creates several openings for the scripts you alrea
 
 This is a planning estimate. More scripts or ten openings per script add work. AI replies and file creation add waiting time. Audience results come after production and publication.
 
+## Your first useful step
+
+Generate the opening options, then choose a manageable production set. You can start with one or two versions and keep the other candidates for later. More candidates do not mean more filming today. Your remaining ideas stay in the queue.
+
 ## 1. Keep the core video identifiable
 
 Your script already contains an explanation, demonstration and next action. Keep track of the version you are using.
+
+![Different opening packages join one unchanged explanation and next action.](visuals/01-openings-one-body.png)
 
 Different openings can introduce that same body. That gives you more ways to present a useful idea without writing a completely different video each time.
 
@@ -55,6 +61,8 @@ You can ask for five or ten candidates. Then choose the production batch you can
 ## 4. Know what you are testing
 
 “Which opening helps the intended viewer reach the demonstration?” is a useful question.
+
+![Record what changes, what stays the same and what the comparison can teach you.](visuals/02-plan-the-comparison.png)
 
 Keep the body and other relevant choices consistent where possible. If you change the spoken line, first visual and text together, you are comparing complete opening packages. You will not know which component caused a difference.
 

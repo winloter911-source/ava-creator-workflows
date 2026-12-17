@@ -1,5 +1,5 @@
 {
-  "release": "1.6.0",
+  "release": "1.7.0",
   "files": [
     {
       "path": ".gitattributes",
@@ -18,8 +18,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "531485189c50b136c622d1e17189e4d5882d4611d1a78bf40d9a649e08d2f3da",
-      "bytes": 10038
+      "sha256": "ce2fb82eb6289f7f3ea4e1be27ba78ebb22977e103a28df59cd0251380440a76",
+      "bytes": 10795
     },
     {
       "path": "README.md",
@@ -28,18 +28,18 @@
     },
     {
       "path": "VERSION",
-      "sha256": "cb1d9a30bc4ab8a397f39b7d786bb82aca0b816077eefc35d7c822017d75f6a5",
+      "sha256": "bb7320d831e7a151aa901c35e7326c752fa2ef5024f30768c42319b8bed171ed",
       "bytes": 6
     },
     {
       "path": "docs/compatibility.md",
-      "sha256": "e4a20179971fb1cefd89ac4b68779dee87f59f0e1e48f1602dbec1160a0a7a17",
-      "bytes": 17887
+      "sha256": "c9b16e1b4d3b15170e1b1200f33847646651b8919435886691f1e1371930708c",
+      "bytes": 21100
     },
     {
       "path": "docs/lesson-handoffs.md",
-      "sha256": "7d24c94fe6480fb6f71a38aa0ba571f513078c6b0a24fed5bc8accec05662e9c",
-      "bytes": 4157
+      "sha256": "08ed9b473219f2c885d76df98bed634755df7437604a5d64bdfc9e59cab657d4",
+      "bytes": 4201
     },
     {
       "path": "docs/maintaining-lessons.md",
@@ -203,13 +203,13 @@
     },
     {
       "path": "lessons/04-reference-analysis/README.md",
-      "sha256": "6a05c52e86ddfc0ad8397f2c0ba4878c00f7f0f4b150c75765aea1c204d3847e",
-      "bytes": 2873
+      "sha256": "b4576cadce15f7e2654e113a9f7663e304136500f3732ec8abb22995cbcc3a26",
+      "bytes": 2789
     },
     {
       "path": "lessons/04-reference-analysis/lesson.md",
-      "sha256": "45da23a24b837016e5d17e999b5cf2c03fafe0c50609ea7a1a21fbc246494895",
-      "bytes": 9518
+      "sha256": "629ea6995c9293ae28130f6a1e6cdf5c3531b6bd160a42df6f3eac5acc72da1a",
+      "bytes": 10110
     },
     {
       "path": "lessons/04-reference-analysis/start.en.txt",
@@ -227,14 +227,34 @@
       "bytes": 5337
     },
     {
+      "path": "lessons/04-reference-analysis/visuals/01-reference-to-your-idea.png",
+      "sha256": "160a572538a1f293678c392e5c959b8904c07657d54dfe4dff911e7e99e19469",
+      "bytes": 100897
+    },
+    {
+      "path": "lessons/04-reference-analysis/visuals/01-reference-to-your-idea.svg",
+      "sha256": "658f833f991966804ad22b08a50e0eca53ec2edf8f327d04b400a32d21d183da",
+      "bytes": 3132
+    },
+    {
+      "path": "lessons/04-reference-analysis/visuals/02-one-useful-brief.png",
+      "sha256": "60d928b0cf3b4176ffd6bd89065025329401b86396ffad800ac73b24db700bee",
+      "bytes": 83971
+    },
+    {
+      "path": "lessons/04-reference-analysis/visuals/02-one-useful-brief.svg",
+      "sha256": "f7e04ce885991eb1f57df1ce6db7b437648bed93e266fdb641aec036b4546898",
+      "bytes": 2237
+    },
+    {
       "path": "lessons/04-reference-analysis/workflow.en.txt",
-      "sha256": "18f85fa1269d631c107a3b19a7fcfc4adaa7915c848eb4e0748dd0394933b608",
-      "bytes": 52334
+      "sha256": "def85adc8179fb0157fb7fd1d369efd58bf1f8bdb94ff39b31a69d704837b548",
+      "bytes": 54323
     },
     {
       "path": "lessons/05-scripts/README.md",
-      "sha256": "1da9217a0687dc75325fe0cd8ee6b7b54c4de163eacd6b422ec58c41fd7add78",
-      "bytes": 1352
+      "sha256": "1e25b3a176eff7de662c8cebe1d4839545d632b935ddf7d90c14c2e7f97ef891",
+      "bytes": 1382
     },
     {
       "path": "lessons/05-scripts/example.md",
@@ -243,8 +263,8 @@
     },
     {
       "path": "lessons/05-scripts/lesson.md",
-      "sha256": "eb9e4124e2e4521c6b640d06b01fb6e9d41d56dd130c63df830d3d536e79cc6d",
-      "bytes": 5165
+      "sha256": "501ebb52d3783307f16aa9ce767e3a7b42d2e04e2322be012814e1cb91379f8c",
+      "bytes": 5638
     },
     {
       "path": "lessons/05-scripts/start.en.txt",
@@ -262,14 +282,34 @@
       "bytes": 1622
     },
     {
+      "path": "lessons/05-scripts/visuals/01-words-and-visuals.png",
+      "sha256": "c5af97253a34d2e1a7ba13b9b96461bf984ba12c99d2461405a5d0cbb8de07d4",
+      "bytes": 105996
+    },
+    {
+      "path": "lessons/05-scripts/visuals/01-words-and-visuals.svg",
+      "sha256": "5061780f7140d596e4d1e6ea5b02e2aaa5750da0004a6e68639b0c4507f340ca",
+      "bytes": 2737
+    },
+    {
+      "path": "lessons/05-scripts/visuals/02-ready-to-record.png",
+      "sha256": "1c1f9a6f5454a0311ae411a68ae3674a3a1119821a060d09165fb9ae2481f833",
+      "bytes": 97595
+    },
+    {
+      "path": "lessons/05-scripts/visuals/02-ready-to-record.svg",
+      "sha256": "03bf13740902fef21d06a54fe1173832bb684ac16ff9436c6c574bda54b3910e",
+      "bytes": 3113
+    },
+    {
       "path": "lessons/05-scripts/workflow.en.txt",
-      "sha256": "01642575e730570ec5add57b7869be54176b76b9fab1647046aaa640a98e88e9",
-      "bytes": 28201
+      "sha256": "40f714a5b54154368a9bf301203a812ed36762b8f72027c1d526286772088b9c",
+      "bytes": 29278
     },
     {
       "path": "lessons/06-hooks/README.md",
-      "sha256": "10312c46960c9e2a7a238895220f618e1a98e10850a12d57fc7feb60d80f6304",
-      "bytes": 1344
+      "sha256": "89466c3d7740ffeecb888223fb6a472841fb8f037f0a991415a67fbdef2e6bf4",
+      "bytes": 1374
     },
     {
       "path": "lessons/06-hooks/example.md",
@@ -278,8 +318,8 @@
     },
     {
       "path": "lessons/06-hooks/lesson.md",
-      "sha256": "c26c317cb212e75e001601ac025acad633dc47a09aab99399ee67640e56a163c",
-      "bytes": 4697
+      "sha256": "57a3c2f109a8319434dc69181a83b60d582f6ef34dd7e5e5774c67ff7a822ad0",
+      "bytes": 5197
     },
     {
       "path": "lessons/06-hooks/start.en.txt",
@@ -297,14 +337,34 @@
       "bytes": 1590
     },
     {
+      "path": "lessons/06-hooks/visuals/01-openings-one-body.png",
+      "sha256": "9311a0726bbf503e3e182aac38aa22feecf82fc69ed637233cb13e756d7a1497",
+      "bytes": 98645
+    },
+    {
+      "path": "lessons/06-hooks/visuals/01-openings-one-body.svg",
+      "sha256": "9c5fb3778a4f0f7951fca151fe1b229d17dafa0ea190cc20a2ea53cbe2b6a4d6",
+      "bytes": 2804
+    },
+    {
+      "path": "lessons/06-hooks/visuals/02-plan-the-comparison.png",
+      "sha256": "3a8a791023ddd639d43629d13c20494b1e4e69498eaf00fef078402ef1a7c0c6",
+      "bytes": 97885
+    },
+    {
+      "path": "lessons/06-hooks/visuals/02-plan-the-comparison.svg",
+      "sha256": "7aff35bb0350545cec4736ae5d2849caab422ae9bed52c511ba5c71426bd130f",
+      "bytes": 3102
+    },
+    {
       "path": "lessons/06-hooks/workflow.en.txt",
-      "sha256": "cdf58c71dac253740f51c90cb2bd14fea3a984dff3382590b1bfe910e75ae2a9",
-      "bytes": 27738
+      "sha256": "4bc4115fa2ca34cee12a8fd9215d1eb7b9d344b56573b2c80bfb681b708a0695",
+      "bytes": 28815
     },
     {
       "path": "lessons/07-production/README.md",
-      "sha256": "27d7251519d7cf3569e2247c9fee945f23e084ff29532161136e50cc05bf5ead",
-      "bytes": 1463
+      "sha256": "bf980d989ec6e68dac77389e477a7646cc5c7645aa1666d2d45d86ea5d62b478",
+      "bytes": 1493
     },
     {
       "path": "lessons/07-production/example.md",
@@ -313,8 +373,8 @@
     },
     {
       "path": "lessons/07-production/lesson.md",
-      "sha256": "79da8531029f91d6ff3f97a320f3f9c96cbb8e90d992b26a5ffe8dc269897996",
-      "bytes": 4849
+      "sha256": "000c19b86e48c9c210c54b7bde371fab13f18dfbb45d17f62a7b91909fc61f82",
+      "bytes": 6112
     },
     {
       "path": "lessons/07-production/start.en.txt",
@@ -332,14 +392,34 @@
       "bytes": 1887
     },
     {
+      "path": "lessons/07-production/visuals/01-two-production-routes.png",
+      "sha256": "a2eb44197b4e716cab6f7a688e524b3455ac8713272af850d3540ea72e60e1a9",
+      "bytes": 90695
+    },
+    {
+      "path": "lessons/07-production/visuals/01-two-production-routes.svg",
+      "sha256": "36534894b7de3bc1dd498720b53c9d0c28a05fe4e01f442ccf2e6b7ba009c39a",
+      "bytes": 2705
+    },
+    {
+      "path": "lessons/07-production/visuals/02-review-the-export.png",
+      "sha256": "2af2cb6f57f0e5fdb33f18ae1eaad1876b6f78e68bb18cff724cb9cd1e328702",
+      "bytes": 86170
+    },
+    {
+      "path": "lessons/07-production/visuals/02-review-the-export.svg",
+      "sha256": "cf81363c0367cbd6f46582b78f3f98a921360309fcc577b7ff8c7c2ada049d5f",
+      "bytes": 2245
+    },
+    {
       "path": "lessons/07-production/workflow.en.txt",
-      "sha256": "dd3cc71c2dd917ab30a5ad9d6d4e58e85c82ad6031dc7869b9147b34a5087f54",
-      "bytes": 31674
+      "sha256": "14d6deea546684fa77753bfccfc780e00351b0c69ad99c05f368306f1d923cb8",
+      "bytes": 33995
     },
     {
       "path": "lessons/08-publishing/README.md",
-      "sha256": "427e526472bad18f3af28f370d2d62bef6ffe044ae719ccef12af19fd17d7aa3",
-      "bytes": 1447
+      "sha256": "aed148af82b690b71e0c27ac91c34e5a6576d97743d0bb4bb01e82f782d6be48",
+      "bytes": 1477
     },
     {
       "path": "lessons/08-publishing/example.md",
@@ -348,8 +428,8 @@
     },
     {
       "path": "lessons/08-publishing/lesson.md",
-      "sha256": "0bb0f427eedb0249a70dcdc0efd4fe4da58a8c5c4c06667977a2dd97a67180de",
-      "bytes": 4720
+      "sha256": "449cc27d3838d6e68980504d240b36efbbe8990d2208f849ddb4f5a4455b78a8",
+      "bytes": 5327
     },
     {
       "path": "lessons/08-publishing/start.en.txt",
@@ -367,14 +447,34 @@
       "bytes": 1960
     },
     {
+      "path": "lessons/08-publishing/visuals/01-viewer-path.png",
+      "sha256": "6a9fe30c275436bad40f54551c19772da7e0b285ed0733f704e0997ec4e61210",
+      "bytes": 89955
+    },
+    {
+      "path": "lessons/08-publishing/visuals/01-viewer-path.svg",
+      "sha256": "8028afcee8ab4b161be050d600a521b660fcc8df6436ab5e70903f1b6bf137f9",
+      "bytes": 2283
+    },
+    {
+      "path": "lessons/08-publishing/visuals/02-publication-states.png",
+      "sha256": "602e90996fd19c3fd33539c043bce28c0d2f00259a9e1a459b7aed8dc3f99fbe",
+      "bytes": 98663
+    },
+    {
+      "path": "lessons/08-publishing/visuals/02-publication-states.svg",
+      "sha256": "bc23ebc63991a1bfc369c291f81ad955b7fd6f83089ccda1a37cee7e39570d9c",
+      "bytes": 3125
+    },
+    {
       "path": "lessons/08-publishing/workflow.en.txt",
-      "sha256": "8d6c674fbbbc32924942aeb0348ab14d0ba2614f24978a24f2c8e7f162b63bb3",
-      "bytes": 32710
+      "sha256": "da83ac5134515ac2e2f8173469ae29816b11d4dcb54bc9554f47a81b50e32420",
+      "bytes": 33787
     },
     {
       "path": "lessons/09-review/README.md",
-      "sha256": "c3baa1ae94b49f534ea903243b540ced2342a988da6a59d90dc000eaf05e4cf2",
-      "bytes": 1425
+      "sha256": "80de2f80a032a3b9ad2d086339312bc353dc4be7888739577cf55cf73a9d6bfa",
+      "bytes": 1455
     },
     {
       "path": "lessons/09-review/example.md",
@@ -383,8 +483,8 @@
     },
     {
       "path": "lessons/09-review/lesson.md",
-      "sha256": "343ac167982e60a28f7b8f0d4b4bc0ff4af4f420aeaa3b92e73ad4dada782606",
-      "bytes": 4697
+      "sha256": "0cbec21330e3c20e01f9d912ccc95f1d9191f019ba9ce10c2b263d27cb9358ab",
+      "bytes": 5486
     },
     {
       "path": "lessons/09-review/start.en.txt",
@@ -402,14 +502,34 @@
       "bytes": 2018
     },
     {
+      "path": "lessons/09-review/visuals/01-views-and-the-goal.png",
+      "sha256": "fc4fe70595325e5772ea1c4da1fbbc11aaf4734b04390fb94799fa9e6a833f98",
+      "bytes": 70304
+    },
+    {
+      "path": "lessons/09-review/visuals/01-views-and-the-goal.svg",
+      "sha256": "915bbec91d22ca96d4da024767c31368fb826eec2d43bc49da9886a94dc6f8d9",
+      "bytes": 2539
+    },
+    {
+      "path": "lessons/09-review/visuals/02-observe-test-repeat.png",
+      "sha256": "ba5a009bde7ee2afdbd104aa9b574ff4e78bb0fba04687224e970e2c77adcd48",
+      "bytes": 98977
+    },
+    {
+      "path": "lessons/09-review/visuals/02-observe-test-repeat.svg",
+      "sha256": "1c05d75aa061f002f640e4a46492b6472ce638a3347ea8824f9b811be34d435d",
+      "bytes": 3135
+    },
+    {
       "path": "lessons/09-review/workflow.en.txt",
-      "sha256": "b3e4a456611f681707d1877c06d6fdcd0631461c21e96aea892d270efd778564",
-      "bytes": 32768
+      "sha256": "53b352846b95c6bfe589ea941eda75e97eaa6989a2e3757074af52f572eab69a",
+      "bytes": 33845
     },
     {
       "path": "lessons/README.md",
-      "sha256": "fc94b86c65afe714ebaee40af8ddb6529a27d0f718183ba908e31f4bf921eb99",
-      "bytes": 4891
+      "sha256": "e195adef68e9f3fe28c53a79801fafe2e6204efc7ded666811e6bf05bc99a2a3",
+      "bytes": 5129
     },
     {
       "path": "skills/ava-reference-video-analysis/SKILL.md",

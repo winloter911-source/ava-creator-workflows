@@ -25,8 +25,12 @@ All selected references stay in scope by default. You keep an Idea Blueprint PDF
 
 The reusable [reference video analysis skill](../../skills/ava-reference-video-analysis/SKILL.md) includes a [setup guide](../../skills/ava-reference-video-analysis/references/setup.md) and a local transcription helper. The assistant installs and uses it as part of the workflow. You still launch with the single line above and do not install the skill manually.
 
-## Pilot status
+## Validation status
 
-Workflow `ava.lesson-04.en/0.3.0` is ready for its first participant test with guided setup and AI-assisted analysis. Its input contract, carried fields, question-card block and file instructions have document checks. No completed live Lesson 4 run or generated participant outcome is claimed. Lesson 3's completed six-reference collection is used to check handoff compatibility only. See the validation notes for the separate installation/media checks and untested platforms.
+Workflow `ava.lesson-04.en/0.4.0` includes author rehearsal with six real references, local transcription and sampled-frame inspection. A completed independent participant run is not claimed. See the validation record for exact coverage and limits.
 
 [Validation notes](../../docs/compatibility.md) · [Back to the course map](../README.md)
+
+## Visual lesson aids
+
+Two illustrated explanations are included in the lesson. Editable SVG sources and PNG versions live in `visuals/`.

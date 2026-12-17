@@ -18,6 +18,10 @@ This lesson turns those questions into a practical brief. Your AI assistant stud
 
 These are planning estimates for the first pilot. Package/model downloads, installation processing, transcription, AI replies and file generation add variable waiting time. Missing source material, a new demonstration or a larger collection can add active work. Keep the full agreed scope and split the work across sessions when needed.
 
+## Your first useful step
+
+Start with one reference. Let the assistant show you what it observed, then choose one useful element to adapt with your own example. Apply the same method to the rest of your agreed collection. Your remaining ideas stay in the queue.
+
 ## Let the assistant get ready
 
 The lesson starts by checking what is already available on your computer. If something is missing, the chat shows you a short setup plan and offers to install it. You approve the plan once, and the assistant handles the commands and checks.
@@ -54,13 +58,15 @@ For Alex's fictional example, “show the finished form first” becomes a speci
 
 Access can still vary. If Instagram will not provide a particular reference, the chat may ask you for its video file. The installed tools can then do the breakdown. If you choose to continue without setup or a needed source, the chat makes the remaining evidence limits clear.
 
-The breakdown makes its limits clear. A caption cannot establish the spoken opening. Sampled frames cannot establish every movement or sound. Automatic transcripts can get names and numbers wrong. The chat checks important details when it can and keeps uncertainty visible when it cannot.
+The breakdown makes its limits clear. A caption cannot establish the spoken opening. Sampled frames cannot establish every movement or sound. An important promise may appear only as text on screen. Automatic transcripts can get names and numbers wrong. The chat checks important details when it can and keeps uncertainty visible when it cannot.
 
 Start with one example to learn the method, then apply it to the rest. All references you selected in Lesson 3 stay in scope unless you change that decision. Two videos can share a visual format and still teach different things.
 
 ## 3. Make the idea yours
 
 For each reference, decide what to **keep, change, add and simplify**.
+
+![Observe a useful structure, adapt it to your audience, and support it with your own example.](visuals/01-reference-to-your-idea.png)
 
 Alex keeps the result-first structure. The topic becomes a cleaning business's quote form. Alex adds a real project example and explains the decisions in their own words. A screen recording and a simple voiceover are enough to demonstrate it.
 
@@ -73,6 +79,8 @@ A complicated effect can stay on your future practice list. Choose an achievable
 ## 4. Turn the idea into a useful brief
 
 Each approved idea will have a viewer question, a clear promise, your own example, a short sequence of meaningful points, a practical format and one appropriate next action for the viewer.
+
+![An idea brief connects a viewer question, a clear promise, an original example and the next action.](visuals/02-one-useful-brief.png)
 
 For Alex, the brief could be:
 

@@ -1,5 +1,13 @@
 # Change history
 
+## 1.7.0 — 2026-12-16
+
+- Review Lessons 4–9 through real reference inspection and a clearly separated fictional handoff rehearsal; document exactly what was and was not executed.
+- Add a practical first-action route while retaining every confirmed task, reference, idea and deferred variant.
+- Distinguish text on screen from ASR, add concise Studio navigation and a reusable production brief, and clarify scheduling/no-data checkpoints.
+- Add twelve original illustrated lesson aids with editable SVG sources. Preserve the tested question-card block, one-line launches and timing ranges.
+- Prepare native Skool lesson packages and existing aligned covers for six separate course cards. Remote publication is verified in the author publication record.
+
 ## 1.6.0 — 2026-12-11
 
 - Prepare complete English drafts for Lessons 5–9: scripts, openings, production, publication and review. Each includes a self-contained 0.1.0 workflow, one-line launches, teaching copy, time breakdown, practical help and a fictional worked example.

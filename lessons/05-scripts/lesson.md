@@ -18,6 +18,10 @@ This lesson makes the decisions before the camera comes on. Your AI assistant wr
 
 This is a planning estimate. More scripts or missing demonstrations add work; AI replies and file generation add waiting time. You can pause and continue with the same queue.
 
+## Your first useful step
+
+Get one complete script on the page before polishing the whole batch. React to the draft: what sounds like you, what needs a clearer example, and what you can actually show. Your remaining ideas stay in the queue.
+
 ## 1. Give each script one job
 
 Start with the viewer's question. What should they understand, see or be able to do by the end?
@@ -31,6 +35,8 @@ That is specific enough to write. “Everything about better websites” would n
 ## 2. Let the assistant write the first version
 
 The workflow uses your audience, selected idea, reference observations and own material. It proposes the spoken words and what the viewer should see at each meaningful point.
+
+![A script pairs the exact spoken words with the useful thing shown on screen.](visuals/01-words-and-visuals.png)
 
 For Alex, the explanation can follow a simple sequence:
 
@@ -73,6 +79,8 @@ You can answer with a choice, ordinary text or dictation. Say “Change my answe
 ## 6. Check what you can record
 
 Before confirming, check that each ready script has a clear promise, a supported explanation, your own example, a feasible visual plan and one useful next action.
+
+![A ready script needs a clear promise, supported proof and a workable next step.](visuals/02-ready-to-record.png)
 
 Save **script-pack.pdf**, **scripts.txt**, updated **content-context.txt**, **content-context.json** and **community-card.txt**. Your pack can include pending scripts, clearly marked.
 

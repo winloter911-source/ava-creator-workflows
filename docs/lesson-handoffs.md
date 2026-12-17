@@ -2,7 +2,7 @@
 
 Each lesson adds to the same private context. You can continue in the same chat or give a new chat your latest `content-context.txt` or JSON. One readable source is enough. Keep the actual media and publication evidence when the next step needs them.
 
-These are draft handoff contracts for Lessons 5–9, not a report of a completed participant run.
+These handoff contracts are author-reviewed. Author rehearsals and technical checks are recorded separately from live participant completion.
 
 | From → to | Carry forward | The next lesson does | What must not be assumed |
 | --- | --- | --- | --- |

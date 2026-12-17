@@ -18,9 +18,15 @@ Publish it with a purpose. Give the right viewer a clear next step. Keep enough 
 
 Account setup, uploads, platform processing and future scheduled dates are separate. Scheduled posts stay pending until they actually publish. You can save the plan and return to verify them later.
 
+## Your first useful step
+
+Check the viewer's next step, then prepare one exact post package. Publish the agreed batch from that working setup and keep the real status of every item. Your remaining ideas stay in the queue.
+
 ## Give the viewer somewhere useful to go
 
 Imagine someone watches your video and thinks, "This is exactly what I need."
+
+![For an inquiry goal, the video, profile, offer and contact route must connect.](visuals/01-viewer-path.png)
 
 Then they open your profile. The link is missing. The offer is unclear. Or the video tells them to comment a word for a resource that does not exist yet.
 
@@ -54,6 +60,8 @@ You do not need an automatic "upload everything three times" rule. A repeat shou
 
 The assistant prepares the exact video, account, caption, cover, viewer action and timing. It can help execute the plan using the tools your setup supports. You review any action that still needs your approval before it goes live.
 
+![Prepared, scheduled and published are different states in the publication log.](visuals/02-publication-states.png)
+
 If Studio's publishing route is unavailable, the workflow can guide you through the native platform. For scheduling, it checks whether the chosen method needs your computer to stay on or uses a configured cloud service.
 
 A successful schedule receipt means "scheduled." A verified live post means "published." Your log keeps that difference.
@@ -71,5 +79,7 @@ The workflow reuses supplied context in the same chat. In a new chat, provide yo
 ## Keep the result
 
 Save the Publication Log PDF, CSV, final captions, updated context and community card. Keep the exact post links or available platform receipts.
+
+If you only schedule the batch today, save the log and return after the posts go live. You do not need to leave the chat waiting for the scheduled date.
 
 You are done when the agreed series is actually published and the viewer can take the intended next step. Lesson 9 uses the real results to decide what you should make next.

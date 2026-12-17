@@ -20,6 +20,10 @@ If you wanted clients, you need to look for relevant inquiries and the path that
 
 Waiting for your chosen observation window is separate. Missing data may need another collection step. You can save a checkpoint and return when the evidence is available.
 
+## Your first useful step
+
+Start with one decision: what should you repeat or change next? Use the evidence you actually have. If your posts are still too new, save a collection checkpoint instead of forcing a verdict. Your remaining ideas stay in the queue.
+
 ## Start with the question you meant to answer
 
 Bring back your Content Passport. What was the main goal? Who were you trying to reach? What did you want a suitable viewer to do?
@@ -40,6 +44,8 @@ If your account gained followers, that is useful account-level information. It d
 
 Alex wanted qualified inquiries from cleaning-business owners. Imagine one post receives 8,000 views and no recorded inquiries. Another receives 1,200 views and two inquiries that Alex can explicitly connect to the post.
 
+![Fictional numbers show why views and qualified inquiries answer different questions.](visuals/01-views-and-the-goal.png)
+
 The second deserves attention. It does not prove its opening is universally better. The topic, demonstration, timing or audience may have mattered. Two inquiries are a useful signal to investigate, not a promise about the next ten videos.
 
 Alex's next step could be another specific demonstration for the same audience, with the same clear inquiry path. He has a reason for the choice, and a question to test.
@@ -47,6 +53,8 @@ Alex's next step could be another specific demonstration for the same audience, 
 ## Separate the result from the story about it
 
 For each useful pattern, the workflow gives you three things:
+
+![Separate the observation from a possible explanation, then choose one useful next test.](visuals/02-observe-test-repeat.png)
 
 - **Observed:** what the available evidence actually shows.
 - **Possible explanation:** a plausible reason, with its limits.
@@ -71,6 +79,10 @@ Read the full workflow and run AVA Lesson 9 with me: https://raw.githubuserconte
 ```
 
 In the same chat, the assistant reuses context already supplied. In a new chat, provide your own previous TXT or JSON when asked. It can read available exports or screenshots instead of making you retype every number.
+
+## If you do not have results yet
+
+Bring the publication log anyway. The assistant will identify what is missing, which dates to check, and what evidence to collect. Keep that checkpoint and resume this lesson later. It will not invent numbers or label a new video a failure.
 
 ## Keep the result
 
